@@ -23,3 +23,7 @@ Check primary sources and formal method references, formulas, dimensions, figure
 
 ## V0.2.0 — Air Science: Back to Basics (2026-12-10)
 Ten new bilingual topics: basics, PM, NOx, SO2, ozone, CO, VOC, lead, AQHI and standards. Official source links and phase dates; pending human review. Run `python tools/build.py` to regenerate. Educational, not compliance advice.
+
+
+## V0.3.0 — Air Science deep dive and mobile navigation
+Eleven new bilingual topics covering chemistry, instruments, six control/engineering topics, IAQ, dispersion and Hong Kong law. Category taps focus and scroll to results; result count, clear/back controls, and air subcategories are available. Existing standards are preserved. New content awaits human review. Run `python tools/build.py` to regenerate. No backend or tracking added.

@@ -68,7 +68,8 @@
           "Roadside stations reflect near-traffic conditions; general stations represent broader areas. Compare site type, averaging time, measurement method and completeness. Emission limits, indoor guidelines and ambient standards are distinct."
         ]
       ]
-    }
+    },
+    "group": "basics"
   },
   {
     "id": "particulate-matter",
@@ -139,7 +140,8 @@
           "Gravimetry divides filter mass gain by sampled air volume; designated equivalent methods can monitor continuously. Optical sensors are affected by humidity and particle properties. Dust suppression, fabric filters, electrostatic precipitators and suitable filtration control particles. Hong Kong uses RSP for PM₁₀ and FSP for PM₂.₅."
         ]
       ]
-    }
+    },
+    "group": "basics"
   },
   {
     "id": "nitrogen-oxides",
@@ -210,7 +212,8 @@
           "NO₂ irritates airways and may aggravate asthma. Chemiluminescence is a typical monitoring method with converter-interference control. Low-NOₓ burners, catalytic converters and SCR reduce emissions. Roadside NO₂ reflects traffic and chemistry; ambient NO₂ standards are not NOₓ emission limits."
         ]
       ]
-    }
+    },
+    "group": "basics"
   },
   {
     "id": "sulphur-dioxide",
@@ -281,7 +284,8 @@
           "Low-sulphur fuel reduces emissions; wet desulphurisation uses absorption and reaction. Limestone systems can form gypsum under suitable oxidation. Hong Kong has 10-minute and 24-hour AQOs, which are not interchangeable."
         ]
       ]
-    }
+    },
+    "group": "basics"
   },
   {
     "id": "ground-level-ozone",
@@ -352,7 +356,8 @@
           "Ozone can cause airway inflammation, reduced lung function and asthma symptoms, and harm vegetation. UV absorption is a typical measurement principle. Regional transport, sunlight and wind influence Hong Kong ozone. Hong Kong has eight-hour and peak-season AQOs."
         ]
       ]
-    }
+    },
+    "group": "basics"
   },
   {
     "id": "carbon-monoxide",
@@ -423,7 +428,8 @@
           "Ambient monitoring commonly uses non-dispersive infrared (NDIR). Domestic CO alarms have separate alarm standards; AQOs are not alarm thresholds. Do not use charcoal or combustion devices in enclosed spaces."
         ]
       ]
-    }
+    },
+    "group": "basics"
   },
   {
     "id": "volatile-organic-compounds",
@@ -494,7 +500,8 @@
           "Sorbent sampling and gas chromatography can identify constituents; PID or metal-oxide readings depend on calibration, humidity and composition. Prioritise source substitution and ventilation. Activated carbon has finite capacity; HEPA is not general gas-phase VOC removal. Hong Kong's voluntary office/public-place IAQ certification is distinct from outdoor AQOs."
         ]
       ]
-    }
+    },
+    "group": "basics"
   },
   {
     "id": "lead-air-pollution",
@@ -565,7 +572,8 @@
           "Hong Kong annual 0.5 µg/m³ differs from US 0.15 µg/m³ based on the maximum consecutive three-month mean within three years. Sampling fractions and averaging periods may differ; direct stringency ranking is inappropriate."
         ]
       ]
-    }
+    },
+    "group": "basics"
   },
   {
     "id": "aqhi",
@@ -624,7 +632,8 @@
           "1–3 low, 4–6 moderate, 7 high, 8–10 very high and 10+ serious. AQHI communicates short-term health risk; AQOs are ambient objectives. US and Mainland AQI algorithms differ. Low AQHI does not establish annual AQO compliance."
         ]
       ]
-    }
+    },
+    "group": "monitor"
   },
   {
     "id": "air-quality-standards",
@@ -1185,7 +1194,8 @@
         ],
         "note": "* Lead is a GB Table 2 additional item, not phased Table 1; check implementation. Ozone eight-hour daily maximum and statistical forms vary by framework. WHO daily/eight-hour values generally use the 99th percentile (~3–4 days/year). Other WHO 2005 short-term guidelines, US secondary standards and EU long-term ozone objectives omitted. Original texts prevail."
       }
-    }
+    },
+    "group": "standards"
   },
   {
     "id": "wet-scrubber",
@@ -1282,7 +1292,8 @@
           "Water does not absorb every gas effectively. Packed towers are not equivalent to Venturi scrubbers. Contaminants transferred to the liquid still require appropriate blowdown management."
         ]
       ]
-    }
+    },
+    "group": "control"
   },
   {
     "id": "sewage-treatment",
@@ -1454,6 +1465,738 @@
         [
           "Limitations and misconceptions [1]",
           "BOD is not COD or a measure of all toxic contaminants. Inhibitory substances, incubation conditions and microbial communities can influence results."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "atmospheric-chemistry",
+    "cat": "air",
+    "group": "basics",
+    "keywords": "OH radical aerosol secondary 大氣化學 自由基 二次氣膠",
+    "refs": [
+      [
+        "US EPA — PM basics",
+        "https://www.epa.gov/pm-pollution/particulate-matter-pm-basics"
+      ],
+      [
+        "US EPA — Ground-level ozone basics",
+        "https://www.epa.gov/ground-level-ozone-pollution/ground-level-ozone-basics"
+      ],
+      [
+        "Hong Kong EPD — Emission inventory",
+        "https://www.epd.gov.hk/epd/english/environmentinhk/air/data/emission_inve.html"
+      ]
+    ],
+    "zh-hk": {
+      "title": "大氣化學與二次氣膠",
+      "summary": "從自由基、光化學反應至區域性微粒。",
+      "caption": "原創概念示意，非比例圖或實測資料。",
+      "diagram": [
+        "前驅物",
+        "氧化及分配",
+        "二次氣膠"
+      ],
+      "sections": [
+        [
+          "反應機制 [1–2]",
+          "OH 自由基是日間大氣重要氧化劑，NO₃ 自由基在夜間亦可參與反應。SO₂ 氧化可形成硫酸；NO₂ 與 OH 可生成硝酸；NH₃ 可中和酸性物質形成銨鹽。VOC 氧化產物若揮發性降低，可進入粒子相形成二次有機氣膠。"
+        ],
+        [
+          "氣粒平衡與天氣 [1–2]",
+          "NH₃(g) + HNO₃(g) ⇌ NH₄NO₃(p)。溫度、相對濕度及氣膠酸度均可改變氣粒分配；較低溫度一般有利硝酸銨凝結。實際氣膠化學包括多相反應，不能只靠一條方程預測濃度。"
+        ],
+        [
+          "香港應用 [3]",
+          "排放清單描述源頭排放量，不能直接等同某監測站的濃度。須結合區域輸送、氣象及化學轉化理解二次污染。控制前驅物時須考慮非線性反應。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Atmospheric chemistry and secondary aerosol",
+      "summary": "From radicals and photochemistry to regional particles.",
+      "caption": "Original conceptual illustration, not to scale or measured data.",
+      "diagram": [
+        "Precursors",
+        "Oxidation / partition",
+        "Secondary aerosol"
+      ],
+      "sections": [
+        [
+          "Reaction mechanisms [1–2]",
+          "OH is an important daytime atmospheric oxidant; NO₃ radicals also participate at night. SO₂ oxidation can form sulfuric acid; NO₂ plus OH forms nitric acid; NH₃ can neutralise acids to form ammonium salts. Less volatile VOC oxidation products may partition into particles as secondary organic aerosol."
+        ],
+        [
+          "Gas-particle equilibrium and weather [1–2]",
+          "NH₃(g) + HNO₃(g) ⇌ NH₄NO₃(p). Temperature, relative humidity and aerosol acidity influence partitioning; lower temperatures generally favour particulate ammonium nitrate. Real aerosol chemistry includes multiphase reactions and cannot be predicted from one equation alone."
+        ],
+        [
+          "Hong Kong application [3]",
+          "An inventory describes emissions at source, not concentrations at a particular monitor. Regional transport, meteorology and chemistry determine secondary pollution. Precursor control must account for nonlinear chemistry."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "air-monitoring",
+    "cat": "air",
+    "group": "monitor",
+    "keywords": "NDIR UV fluorescence chemiluminescence BAM TEOM QA QC 監測",
+    "refs": [
+      [
+        "US EPA — Reference and equivalent ambient monitoring methods",
+        "https://www.epa.gov/amtic/air-monitoring-methods-criteria-pollutants"
+      ],
+      [
+        "US EPA — Sampling methods for criteria pollutants",
+        "https://aqs.epa.gov/aqsweb/documents/codetables/methods_criteria.html"
+      ],
+      [
+        "US EPA — Best practices for review and validation of ambient monitoring data",
+        "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1013CPT.TXT"
+      ]
+    ],
+    "zh-hk": {
+      "title": "空氣監測儀器與品質控制",
+      "summary": "比較氣體光學方法、化學發光、微粒重量及連續監測。",
+      "caption": "原創概念示意，非比例圖或實測資料。",
+      "diagram": [
+        "採樣",
+        "訊號與校準",
+        "有效數據"
+      ],
+      "sections": [
+        [
+          "氣體監測 [1–2]",
+          "CO 常用非分散紅外線（NDIR），利用特定紅外吸收；O₃ 常用 UV 吸收（Beer–Lambert 定律 I/I₀ = exp(−αL)）；SO₂ 可用 UV 螢光；NO 以與臭氧反應產生的化學發光量測，NO₂ 則需適當轉換或獨立分析。水氣和其他成分可造成干擾。"
+        ],
+        [
+          "粒子監測 [1–2]",
+          "重量法以濾膜增重除以採樣體積。BAM 利用 β 射線穿透濾帶時的衰減估算沉積質量；TEOM 以振盪元件的頻率變化推算質量。半揮發成分、濕度、流量及採樣頭會影響結果。"
+        ],
+        [
+          "QA/QC [1–3]",
+          "檢查零點、跨度、流量、溫壓修正、校準可追溯性、資料捕獲率及異常旗標。美國 FRM/FEM 是指定方法，並非任何同類儀器皆獲認可。低成本感測器宜共址比對，不能直接當作法定證據。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Air monitoring instruments and quality assurance",
+      "summary": "Compare gas optics, chemiluminescence, gravimetry and continuous PM monitoring.",
+      "caption": "Original conceptual illustration, not to scale or measured data.",
+      "diagram": [
+        "Sampling",
+        "Signal / calibration",
+        "Validated data"
+      ],
+      "sections": [
+        [
+          "Gas monitoring [1–2]",
+          "CO is commonly measured by non-dispersive infrared absorption; O₃ by UV absorption (Beer–Lambert law I/I₀ = exp(−αL)); SO₂ by UV fluorescence; NO by chemiluminescence from reaction with ozone, while NO₂ requires suitable conversion or separate analysis. Water vapour and other constituents can interfere."
+        ],
+        [
+          "Particle monitoring [1–2]",
+          "Gravimetry divides filter mass gain by sample volume. Beta attenuation monitors (BAM) infer deposited mass from attenuation through filter tape; TEOM instruments infer mass from a change in oscillation frequency. Semivolatile material, humidity, flow and inlet size selection affect results."
+        ],
+        [
+          "QA/QC [1–3]",
+          "Check zero, span, flow, temperature/pressure corrections, calibration traceability, data capture and validation flags. US FRM/FEM status is method-specific, not automatic for all instruments using a similar principle. Collocate low-cost sensors for comparison; do not assume regulatory equivalence."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "cyclone-separator",
+    "cat": "air",
+    "group": "control",
+    "keywords": "cyclone 旋風分離器 離心 慣性 cut diameter",
+    "refs": [
+      [
+        "US EPA — Monitoring by control technique",
+        "https://www.epa.gov/air-emissions-monitoring-knowledge-base/monitoring-control-technique"
+      ],
+      [
+        "US EPA — Air pollution control cost manual and technical guidance",
+        "https://www.epa.gov/economic-and-cost-analysis-air-pollution-regulations/cost-reports-and-guidance-air-pollution"
+      ]
+    ],
+    "zh-hk": {
+      "title": "旋風分離器（Cyclone）",
+      "summary": "利用粒子慣性及旋轉氣流作氣固分離。",
+      "caption": "原創概念示意，非比例圖或實測資料。",
+      "diagram": [
+        "切向進氣",
+        "旋轉／慣性",
+        "集塵斗"
+      ],
+      "sections": [
+        [
+          "運作原理 [1]",
+          "含塵氣體由切向入口進入，形成旋轉流；較大或較密粒子較難跟隨彎曲氣流，向壁面遷移並落入灰斗，氣體由中心出口離開。"
+        ],
+        [
+          "大學程度 [1–2]",
+          "Stokes 阻力近似下粒子鬆弛時間 τₚ = ρₚdₚ²/(18μ)，忽略滑移修正。Stokes 數 St = τₚU/L，較大值表示粒子較不易跟隨氣流。實際分級效率受幾何、紊流及再夾帶影響。"
+        ],
+        [
+          "限制 [1–2]",
+          "常用作前級除塵，細粒捕集通常不及袋濾器或 ESP。監察壓差、灰斗積塵與漏氣；不應假設能去除氣態 VOC。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Cyclone separators",
+      "summary": "Use particle inertia and swirling flow to separate solids from gas.",
+      "caption": "Original conceptual illustration, not to scale or measured data.",
+      "diagram": [
+        "Tangential inlet",
+        "Swirl / inertia",
+        "Dust hopper"
+      ],
+      "sections": [
+        [
+          "Operating principle [1]",
+          "Dusty gas enters tangentially and forms a swirling flow. Larger or denser particles follow curved streamlines less readily, migrate towards the wall and fall into a hopper; gas exits through the central outlet."
+        ],
+        [
+          "University level [1–2]",
+          "Under Stokes drag, particle relaxation time τₚ = ρₚdₚ²/(18μ), neglecting slip correction. Stokes number St = τₚU/L; larger values indicate less ability to follow flow. Actual grade efficiency depends on geometry, turbulence and re-entrainment."
+        ],
+        [
+          "Limitations [1–2]",
+          "Often used as a pre-cleaner; fine-particle capture is generally less effective than fabric filters or ESPs. Monitor pressure drop, hopper accumulation and leakage. Do not assume gaseous VOC removal."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fabric-filter",
+    "cat": "air",
+    "group": "control",
+    "keywords": "baghouse bag filter 袋式除塵器 粉塵 壓差",
+    "refs": [
+      [
+        "US EPA — Fabric filters",
+        "https://www.epa.gov/air-emissions-monitoring-knowledge-base/monitoring-control-technique-fabric-filters"
+      ],
+      [
+        "US EPA — Monitoring by control technique",
+        "https://www.epa.gov/air-emissions-monitoring-knowledge-base/monitoring-control-technique"
+      ]
+    ],
+    "zh-hk": {
+      "title": "袋式除塵器（Bag Filter）",
+      "summary": "濾料、粉塵層及脈衝清灰的科學。",
+      "caption": "原創概念示意，非比例圖或實測資料。",
+      "diagram": [
+        "含塵氣體",
+        "濾袋／粉塵層",
+        "潔淨氣體"
+      ],
+      "sections": [
+        [
+          "運作 [1]",
+          "氣體穿過濾料，粒子被截留於濾料及逐漸形成的粉塵層。脈衝噴吹、反吹或振動可清除累積粉塵，灰斗收集粉塵。"
+        ],
+        [
+          "大學程度 [1–2]",
+          "表觀過濾速度 v = Q/A，其中 Q 為實際體積流量，A 為有效濾料面積。簡化 Darcy 型模型 ΔP ≈ μv(Rₘ + R꜀)，Rₘ、R꜀ 分別為濾料與粉塵層阻力。積塵可提高過濾效率亦增加阻力。"
+        ],
+        [
+          "運作監測 [1]",
+          "監察出口 PM、漏袋訊號、壓差、溫度及清灰狀態。濾袋破損、結露及不合適濾料可影響效能；壓差正常不等於排放合規。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Fabric filters (baghouses)",
+      "summary": "Filter media, dust cake and pulse cleaning.",
+      "caption": "Original conceptual illustration, not to scale or measured data.",
+      "diagram": [
+        "Dusty gas",
+        "Bags / dust cake",
+        "Cleaned gas"
+      ],
+      "sections": [
+        [
+          "Operation [1]",
+          "Gas passes through fabric, retaining particles in the media and developing dust cake. Pulse jets, reverse air or shaking remove accumulated dust into a hopper."
+        ],
+        [
+          "University level [1–2]",
+          "Face velocity v = Q/A for actual volumetric flow Q and effective fabric area A. A simplified Darcy-type model is ΔP ≈ μv(Rₘ + R꜀), with media and cake resistances. Dust accumulation can improve capture while increasing resistance."
+        ],
+        [
+          "Operational monitoring [1]",
+          "Monitor outlet PM, bag-leak signals, pressure drop, temperature and cleaning. Bag damage, condensation and incompatible fabric can impair performance; normal pressure drop does not establish emission compliance."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "electrostatic-precipitator",
+    "cat": "air",
+    "group": "control",
+    "keywords": "ESP 靜電除塵 Deutsch Anderson 電場",
+    "refs": [
+      [
+        "US EPA — Electrostatic precipitators",
+        "https://www.epa.gov/air-emissions-monitoring-knowledge-base/monitoring-control-technique-electrostatic-precipitators"
+      ],
+      [
+        "US EPA — Monitoring by control technique",
+        "https://www.epa.gov/air-emissions-monitoring-knowledge-base/monitoring-control-technique"
+      ],
+      [
+        "US EPA — Air pollution control cost manual and technical guidance",
+        "https://www.epa.gov/economic-and-cost-analysis-air-pollution-regulations/cost-reports-and-guidance-air-pollution"
+      ]
+    ],
+    "zh-hk": {
+      "title": "靜電除塵器（ESP）",
+      "summary": "電暈放電、粒子帶電及集塵極。",
+      "caption": "原創概念示意，非比例圖或實測資料。",
+      "diagram": [
+        "電暈區",
+        "帶電粒子",
+        "集塵板／灰斗"
+      ],
+      "sections": [
+        [
+          "物理原理 [1]",
+          "高電壓形成電場及電暈，氣體離子使粒子帶電，粒子在電場作用下移向集塵極。乾式 ESP 可透過振打清灰，濕式設備可用液體清洗。"
+        ],
+        [
+          "大學程度 [1–3]",
+          "理想 Deutsch–Anderson 模型 η = 1 − exp(−wA/Q)，w 為有效遷移速度（m/s）、A 為集塵面積（m²）、Q 為實際氣流（m³/s）。例如 w=0.1、A=100、Q=10，理想效率約63.2%。模型假設均勻流場及有效常數，不能當實際設計保證。"
+        ],
+        [
+          "影響因素 [1]",
+          "粒子電阻率、電場、氣流分布、振打再夾帶與電極狀態均影響捕集。應連同出口 PM、電壓電流及設備狀態判讀。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Electrostatic precipitators (ESP)",
+      "summary": "Corona discharge, particle charging and collection electrodes.",
+      "caption": "Original conceptual illustration, not to scale or measured data.",
+      "diagram": [
+        "Corona zone",
+        "Charged particles",
+        "Plates / hopper"
+      ],
+      "sections": [
+        [
+          "Physical principle [1]",
+          "High voltage creates an electric field and corona. Gas ions charge particles, which migrate to collecting electrodes. Dry ESPs may use rapping to remove dust; wet ESPs may wash surfaces with liquid."
+        ],
+        [
+          "University level [1–3]",
+          "Ideal Deutsch–Anderson model: η = 1 − exp(−wA/Q), with effective migration velocity w (m/s), collector area A (m²), and actual flow Q (m³/s). For w=0.1, A=100, Q=10, ideal efficiency is about 63.2%. Uniform flow and constant effective parameters are assumptions, not a design guarantee."
+        ],
+        [
+          "Performance factors [1]",
+          "Particle resistivity, electric field, flow distribution, rapping re-entrainment and electrode condition affect collection. Interpret outlet PM alongside voltage, current and equipment status."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "carbon-adsorption",
+    "cat": "air",
+    "group": "control",
+    "keywords": "activated carbon adsorption 活性碳 吸附 穿透 breakthrough",
+    "refs": [
+      [
+        "US EPA — Monitoring by control technique",
+        "https://www.epa.gov/air-emissions-monitoring-knowledge-base/monitoring-control-technique"
+      ],
+      [
+        "US EPA — Activated carbon adsorber technical documents",
+        "https://www.epa.gov/air-emissions-monitoring-knowledge-base/monitoring-control-technique-activated-carbon-adsorber-0"
+      ],
+      [
+        "US EPA — Guide to air cleaners in the home",
+        "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home"
+      ]
+    ],
+    "zh-hk": {
+      "title": "活性碳吸附與穿透曲線",
+      "summary": "從表面吸附到吸附床飽和。",
+      "caption": "原創概念示意，非比例圖或實測資料。",
+      "diagram": [
+        "VOC 氣體",
+        "多孔碳床",
+        "穿透／更換"
+      ],
+      "sections": [
+        [
+          "原理 [1–2]",
+          "活性碳具多孔結構及高比表面積。吸附是分子在固體表面累積，與吸收進入液相不同。容量受污染物性質、溫度、濕度及競爭吸附影響。"
+        ],
+        [
+          "大學程度 [1–2]",
+          "Langmuir 理想等溫式 q = qmax bC/(1+bC)，假設均勻獨立吸附位及單層吸附。真實多孔碳及混合 VOC 往往偏離假設。穿透曲線用 Cout/Cin 隨時間描述；出口濃度上升表示吸附床逐步失效。"
+        ],
+        [
+          "限制與控制 [2–3]",
+          "監察入口／出口濃度、壓差、溫度及更換或再生周期。活性碳不能通用去除所有氣體，薄碳濾片的壽命亦可能很短；應按適用污染物選擇。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Activated carbon adsorption and breakthrough",
+      "summary": "From surface adsorption to bed breakthrough.",
+      "caption": "Original conceptual illustration, not to scale or measured data.",
+      "diagram": [
+        "VOC gas",
+        "Porous carbon bed",
+        "Breakthrough"
+      ],
+      "sections": [
+        [
+          "Principle [1–2]",
+          "Activated carbon has a porous structure and high surface area. Adsorption accumulates molecules on a solid surface, unlike absorption into a liquid. Capacity depends on pollutant properties, temperature, humidity and competition."
+        ],
+        [
+          "University level [1–2]",
+          "The ideal Langmuir isotherm q = qmax bC/(1+bC) assumes uniform independent sites and monolayer adsorption. Real porous carbons and mixed VOCs often deviate. Breakthrough curves show Cout/Cin versus time; rising outlet concentration indicates progressive loss of removal."
+        ],
+        [
+          "Limitations and control [2–3]",
+          "Monitor inlet/outlet concentration, pressure drop, temperature and replacement or regeneration schedule. Carbon does not universally remove all gases, and thin carbon filters may have short service life; select for the intended pollutant."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "scr-and-sncr",
+    "cat": "air",
+    "group": "control",
+    "keywords": "SCR SNCR NOx ammonia slip 選擇性催化還原",
+    "refs": [
+      [
+        "US EPA — Air pollution control cost manual and technical guidance",
+        "https://www.epa.gov/economic-and-cost-analysis-air-pollution-regulations/cost-reports-and-guidance-air-pollution"
+      ],
+      [
+        "US EPA — Monitoring by control technique",
+        "https://www.epa.gov/air-emissions-monitoring-knowledge-base/monitoring-control-technique"
+      ]
+    ],
+    "zh-hk": {
+      "title": "SCR 與 SNCR 脫硝",
+      "summary": "還原 NOₓ 的化學反應、操作限制及副作用。",
+      "caption": "原創概念示意，非比例圖或實測資料。",
+      "diagram": [
+        "含 NOₓ 廢氣",
+        "還原反應",
+        "N₂ / H₂O"
+      ],
+      "sections": [
+        [
+          "反應原理 [1]",
+          "選擇性催化還原（SCR）利用催化劑及還原劑促進 NOₓ 轉為氮氣及水；代表反應 4NH₃ + 4NO + O₂ → 4N₂ + 6H₂O。SNCR 不用催化劑，需不同溫度範圍以達有效反應。"
+        ],
+        [
+          "限制與監測 [1–2]",
+          "溫度、混合、NOₓ 組成、催化劑活性及還原劑分布影響效率。過量或反應不足可造成氨逃逸；催化劑可受粉塵或毒化物影響。實際運作須依設備設計與牌照條件。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "SCR and SNCR for NOₓ control",
+      "summary": "Reduction chemistry, operating limitations and side effects.",
+      "caption": "Original conceptual illustration, not to scale or measured data.",
+      "diagram": [
+        "NOₓ gas",
+        "Reduction reaction",
+        "N₂ / H₂O"
+      ],
+      "sections": [
+        [
+          "Reaction principle [1]",
+          "Selective catalytic reduction (SCR) uses a catalyst and reductant to convert NOₓ to nitrogen and water; a representative reaction is 4NH₃ + 4NO + O₂ → 4N₂ + 6H₂O. SNCR uses no catalyst and requires a different temperature range."
+        ],
+        [
+          "Limitations and monitoring [1–2]",
+          "Temperature, mixing, NOₓ composition, catalyst activity and reductant distribution affect efficiency. Excess or incomplete reaction can cause ammonia slip; dust or catalyst poisons may impair catalyst performance. Actual operation depends on equipment design and licence conditions."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "thermal-oxidation",
+    "cat": "air",
+    "group": "control",
+    "keywords": "RTO regenerative thermal oxidizer VOC 蓄熱式熱氧化",
+    "refs": [
+      [
+        "US EPA — Thermal oxidizers",
+        "https://www.epa.gov/air-emissions-monitoring-knowledge-base/monitoring-control-technique-thermal-oxidizer"
+      ],
+      [
+        "US EPA — Monitoring by control technique",
+        "https://www.epa.gov/air-emissions-monitoring-knowledge-base/monitoring-control-technique"
+      ],
+      [
+        "US EPA — Air pollution control cost manual and technical guidance",
+        "https://www.epa.gov/economic-and-cost-analysis-air-pollution-regulations/cost-reports-and-guidance-air-pollution"
+      ]
+    ],
+    "zh-hk": {
+      "title": "蓄熱式熱氧化器（RTO）",
+      "summary": "氧化 VOC、回收熱能及運作限制。",
+      "caption": "原創概念示意，非比例圖或實測資料。",
+      "diagram": [
+        "VOC 廢氣",
+        "熱氧化",
+        "蓄熱回收"
+      ],
+      "sections": [
+        [
+          "原理 [1]",
+          "熱氧化利用高溫、足夠停留及混合將可氧化污染物轉為較簡單產物。RTO 透過蓄熱介質及交替氣流回收熱量，降低外加燃料需求。"
+        ],
+        [
+          "限制 [1–3]",
+          "不完全氧化可產生 CO 等副產物；含鹵或硫化合物可能產生酸性氣體，須配合適當後處理。熱氧化可能形成 NOₓ，亦涉及能源消耗。"
+        ],
+        [
+          "監測 [1]",
+          "入口及出口 VOC、燃燒室溫度、流量和切換閥狀態是常見指標；須另確認安全控制及適用排放限制。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Regenerative thermal oxidisers (RTO)",
+      "summary": "Oxidise VOCs, recover heat and understand limitations.",
+      "caption": "Original conceptual illustration, not to scale or measured data.",
+      "diagram": [
+        "VOC gas",
+        "Thermal oxidation",
+        "Heat recovery"
+      ],
+      "sections": [
+        [
+          "Principle [1]",
+          "Thermal oxidation uses temperature, residence time and mixing to convert oxidisable pollutants to simpler products. An RTO recovers heat through regenerative media and alternating flow, reducing supplementary fuel demand."
+        ],
+        [
+          "Limitations [1–3]",
+          "Incomplete oxidation can generate CO and other by-products; halogenated or sulphur compounds may produce acid gases requiring downstream treatment. Thermal oxidation can form NOₓ and consumes energy."
+        ],
+        [
+          "Monitoring [1]",
+          "Inlet/outlet VOC, combustion chamber temperature, flow and switching-valve condition are common indicators; safety controls and applicable emission limits require separate verification."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "indoor-air-quality",
+    "cat": "air",
+    "group": "indoor",
+    "keywords": "IAQ CO2 radon ventilation ACH indoor 室內空氣 通風 氡",
+    "refs": [
+      [
+        "Hong Kong IAQ — Certification scheme background",
+        "https://www.iaq.gov.hk/en/iaq_certification_scheme/background.html"
+      ],
+      [
+        "Hong Kong IAQ — FAQs",
+        "https://www.iaq.gov.hk/en/faq.html"
+      ],
+      [
+        "US EPA — Improving indoor air quality",
+        "https://www.epa.gov/indoor-air-quality-iaq/improving-indoor-air-quality"
+      ],
+      [
+        "US EPA — Guide to air cleaners in the home",
+        "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home"
+      ]
+    ],
+    "zh-hk": {
+      "title": "室內空氣質素：CO₂、氡氣與通風",
+      "summary": "區分通風指標、粒子及氣態污染物。",
+      "caption": "原創概念示意，非比例圖或實測資料。",
+      "diagram": [
+        "室內污染源",
+        "通風／過濾",
+        "人體暴露"
+      ],
+      "sections": [
+        [
+          "污染物與指標 [1–2]",
+          "CO₂ 在有人活動的空間可反映人員相關通風狀況，但不代表所有污染物；氡是放射性氣體，長期暴露可增加肺癌風險。甲醛、VOC、粒子及燃燒產物須個別評估。香港自願 IAQ 檢定適用於辦公室及公眾場所，2019-07-01 起採修訂指標，並非所有住宅的法定限值。"
+        ],
+        [
+          "大學程度：室內質量平衡",
+          "完全混合且定常流量：dC/dt = S/V + λ(Cout − C) − kC；S 為室內排放量、V 為體積、λ 為換氣率、k 為額外一階去除率。無源、無室外背景且 k=0 時 C/C₀ = exp(−λt)。實際空間可能不完全混合。"
+        ],
+        [
+          "控制策略 [3–4]",
+          "先控制源頭，再按戶外空氣情況通風。HEPA 主要處理粒子；適用的氣態吸附介質可處理部分 VOC。循環空氣清新機一般不移除人員產生的 CO₂，也不能代替氡的源頭治理。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Indoor air quality: CO₂, radon and ventilation",
+      "summary": "Distinguish ventilation indicators, particles and gases.",
+      "caption": "Original conceptual illustration, not to scale or measured data.",
+      "diagram": [
+        "Indoor sources",
+        "Ventilation / filtration",
+        "Exposure"
+      ],
+      "sections": [
+        [
+          "Pollutants and indicators [1–2]",
+          "CO₂ in occupied spaces can indicate ventilation relative to occupancy but does not represent all pollutants. Radon is radioactive and long-term exposure raises lung cancer risk. Assess formaldehyde, VOCs, particles and combustion pollutants separately. Hong Kong's voluntary IAQ scheme covers offices and public places, with revised objectives from 2019-07-01; these are not statutory limits for all homes."
+        ],
+        [
+          "University level: indoor mass balance",
+          "For a well-mixed space with constant flow, dC/dt = S/V + λ(Cout − C) − kC; S is indoor emission rate, V volume, λ air exchange rate and k additional first-order removal. With no source, no outdoor background and k=0, C/C₀ = exp(−λt). Real spaces may not be perfectly mixed."
+        ],
+        [
+          "Control strategy [3–4]",
+          "Control sources first, then ventilate according to outdoor conditions. HEPA targets particles; suitable gas media can remove selected VOCs. Recirculating air cleaners generally do not remove occupant-generated CO₂ or replace radon source mitigation."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "air-dispersion",
+    "cat": "air",
+    "group": "basics",
+    "keywords": "Gaussian plume inversion wind mixing height 高斯煙羽 逆溫 擴散",
+    "refs": [
+      [
+        "US EPA — Preferred and recommended dispersion models",
+        "https://www.epa.gov/scram/air-quality-dispersion-modeling-preferred-and-recommended-models"
+      ],
+      [
+        "Hong Kong EPD — Emission inventory",
+        "https://www.epd.gov.hk/epd/english/environmentinhk/air/data/emission_inve.html"
+      ]
+    ],
+    "zh-hk": {
+      "title": "污染物擴散、逆溫與高斯煙羽",
+      "summary": "從風場、紊流及穩定度理解污染物濃度。",
+      "caption": "原創概念示意，非比例圖或實測資料。",
+      "diagram": [
+        "排放源",
+        "風及紊流",
+        "受體濃度"
+      ],
+      "sections": [
+        [
+          "大氣擴散 [1]",
+          "風平流輸送污染物，紊流使煙羽擴散。逆溫層可抑制垂直混合，降低稀釋能力；地形、建築尾流及海陸風均可令濃度分布變複雜。"
+        ],
+        [
+          "大學程度：理想高斯模型 [1]",
+          "穩態點源、均勻風及平坦地面、完全反射地表、無化學反應：C(x,y,z)=Q/(2πuσyσz) × exp(−y²/(2σy²)) × [exp(−(z−H)²/(2σz²))+exp(−(z+H)²/(2σz²))]。Q 為質量排放率，u 為風速，H 為有效煙羽高度，σy、σz 為擴散尺度；各單位須一致。"
+        ],
+        [
+          "適用限制 [1–2]",
+          "此公式只供教育，並非 AERMOD 的完整算法，不能作香港環評或合規判定。靜風、複雜地形、建築、區域化學及變動排放需適當模型及輸入資料。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Air dispersion, inversions and Gaussian plumes",
+      "summary": "Understand concentration through wind, turbulence and stability.",
+      "caption": "Original conceptual illustration, not to scale or measured data.",
+      "diagram": [
+        "Source",
+        "Wind / turbulence",
+        "Receptor concentration"
+      ],
+      "sections": [
+        [
+          "Atmospheric dispersion [1]",
+          "Wind advects pollutants and turbulence spreads plumes. Temperature inversions can inhibit vertical mixing and dilution; terrain, building wakes and coastal circulations complicate concentration patterns."
+        ],
+        [
+          "University level: ideal Gaussian model [1]",
+          "For a steady point source, uniform wind, flat reflecting ground and no chemistry: C(x,y,z)=Q/(2πuσyσz) × exp(−y²/(2σy²)) × [exp(−(z−H)²/(2σz²))+exp(−(z+H)²/(2σz²))]. Q is mass emission rate, u wind speed, H effective plume height and σy,σz dispersion scales; use consistent units."
+        ],
+        [
+          "Limitations [1–2]",
+          "This educational formula is not the full AERMOD algorithm and is not suitable for Hong Kong EIA or compliance decisions. Calm winds, complex terrain, buildings, regional chemistry and variable emissions need appropriate models and inputs."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "hong-kong-air-law",
+    "cat": "air",
+    "group": "standards",
+    "keywords": "Cap 311 APCO BPM SP licence 法例 牌照 空氣污染",
+    "refs": [
+      [
+        "Hong Kong e-Legislation — Cap. 311",
+        "https://www.elegislation.gov.hk/hk/cap311"
+      ],
+      [
+        "Hong Kong EPD — Guide to the Air Pollution Control Ordinance",
+        "https://www.epd.gov.hk/epd/english/environmentinhk/air/guide_ref/guide_apco.html"
+      ],
+      [
+        "Hong Kong EPD — Air pollution compliance guides and BPM notes",
+        "https://www.epd.gov.hk/epd/english/laws_regulations/comp_guides/cg_air.html"
+      ],
+      [
+        "Hong Kong EPD — Emission inventory",
+        "https://www.epd.gov.hk/epd/english/environmentinhk/air/data/emission_inve.html"
+      ]
+    ],
+    "zh-hk": {
+      "title": "香港空氣污染管制法例與排放管理",
+      "summary": "區分 AQO、排放限值、指明工序與最佳切實可行方法。",
+      "caption": "原創概念示意，非比例圖或實測資料。",
+      "diagram": [
+        "排放源",
+        "法例／牌照",
+        "監測與合規"
+      ],
+      "sections": [
+        [
+          "法例框架 [1–3]",
+          "《空氣污染管制條例》（第311章）及附屬法例構成主要框架；包括指明工序的牌照管制及適用的污染消減機制。指明工序須按現行附表及實際工序判斷，不能只依設備名稱。"
+        ],
+        [
+          "四類數值 [1–3]",
+          "AQO 是環境空氣指標；排放限值適用特定來源、工況、參比狀態及平均時間；BPM 指引提供技術管理參考；牌照條件對個別持牌工序具約束力。不可用環境 AQO 代替煙囪排放限值。"
+        ],
+        [
+          "實務閱讀 [1–4]",
+          "先核實法例現行文本及生效日期，再看附屬法例、牌照與適用 BPM 指引，最後確認採樣方法及監測條件。排放清單用於政策分析，不是個別設施合規證明。此頁非法律意見。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Hong Kong air pollution law and emission management",
+      "summary": "Distinguish AQOs, emission limits, specified processes and BPM.",
+      "caption": "Original conceptual illustration, not to scale or measured data.",
+      "diagram": [
+        "Sources",
+        "Law / licences",
+        "Monitoring / compliance"
+      ],
+      "sections": [
+        [
+          "Legal framework [1–3]",
+          "The Air Pollution Control Ordinance (Cap. 311) and subsidiary legislation provide the main framework, including licensing of specified processes and applicable abatement mechanisms. Determine specified process status from the current schedule and actual operation, not just equipment names."
+        ],
+        [
+          "Four types of requirements [1–3]",
+          "AQOs concern ambient air; emission limits apply to specified sources, operating conditions, reference states and averaging periods; BPM guidance provides technical management context; licence conditions bind individual licensed processes. Ambient AQOs do not substitute for stack emission limits."
+        ],
+        [
+          "Practical reading [1–4]",
+          "First check the current statutory text and commencement dates; then applicable subsidiary legislation, licences and BPM guidance; finally verify sampling and monitoring conditions. An emissions inventory informs policy, not individual facility compliance. This page is not legal advice."
         ]
       ]
     }
