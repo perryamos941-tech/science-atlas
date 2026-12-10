@@ -1,1 +1,21 @@
-# science-atlas
+# Science Atlas 科學圖譜 — v0.1.0
+
+Independent, bilingual Hong Kong applied-science educational prototype. All sample articles are drafts pending human review. No analytics, login, server, paid API or runtime dependencies.
+
+## Publish on GitHub Pages (free public repository)
+1. Create a new public repository called `science-atlas` under your GitHub account. Do not initialize it if pushing via Git; for web upload, a README initialization is fine (replace it with this README).
+2. Upload the **contents** of this folder, preserving paths (not the enclosing folder). GitHub Desktop or Git CLI is recommended to retain `.nojekyll` and nested folders.
+3. Settings → Pages → Build and deployment → Deploy from a branch → main → /(root) → Save.
+4. Open the URL displayed by GitHub Pages after deployment succeeds.
+
+## Preview locally
+`python -m http.server 8000` from this folder; open `http://localhost:8000/`. No build is necessary for the included HTML.
+
+## Edit / rebuild
+`tools/content.json` contains the paired zh-hk/en article content and references. `tools/build.py` is a standard-library static site generator; run `python tools/build.py` after editing. Commit source and generated HTML together. Styles and interactive logic are under `assets/`. Separate language URLs and relative paths support project Pages. The food science discipline is reserved for later expansion.
+
+## Editorial controls
+Check primary sources and formal method references, formulas, dimensions, figure labels and both languages before promoting content from draft. No non-public workplace material. Verify copyright and current legal requirements before using legal content. The current site is not engineering or regulatory advice. The prototype uses a dependency-free generator rather than Astro, to enable direct branch-based Pages publishing; migration to Astro can be considered after review.
+
+## Version history
+0.1.0 — bilingual index, eight environmental categories, three draft articles, original SVGs, step controls, search, pollutant mass-removal calculator, mobile layout.
