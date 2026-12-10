@@ -31,3 +31,7 @@ Eleven new bilingual topics covering chemistry, instruments, six control/enginee
 
 ## V0.3.1 — Native mobile category navigation
 Category links now use URL query parameters and native #featured fragments. On load, the selected category is restored and a direct positional scroll is applied after layout. Versioned CSS/JS URLs avoid stale assets on the updated homepages. Existing content unchanged.
+
+
+## V0.4.0 — Editorial field reference
+Navy/ivory editorial layout, compact article index, 24 original bilingual SVG illustrations (48 language assets), full-size figure links, explicit concentration units and mobile expandable standards comparisons. All source links, article text and standards values retained. Figure captions updated for BOD and PM2.5 comparison. Illustrations are educational and pending expert review. Native category navigation retained.

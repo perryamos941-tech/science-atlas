@@ -668,7 +668,7 @@
     "zh-hk": {
       "title": "環境空氣質素標準：香港、美國、歐盟、國標與 WHO",
       "summary": "現行及未來標準、平均時間、統計形式與官方來源。",
-      "caption": "原創概念圖，非比例或實測資料。",
+      "caption": "數值取自本文標準比較表 [1–6]，並非實測濃度。",
       "diagram": [
         "濃度",
         "平均／統計",
@@ -933,7 +933,7 @@
     "en": {
       "title": "Ambient air quality standards: Hong Kong, US, EU, Mainland China and WHO",
       "summary": "Current and future levels, averaging periods, statistical forms and official sources.",
-      "caption": "Original conceptual diagram; not to scale or measured data.",
+      "caption": "Values from the comparison table [1–6], not measured concentrations.",
       "diagram": [
         "Concentration",
         "Averaging / statistics",
@@ -1425,7 +1425,7 @@
     "zh-hk": {
       "title": "生化需氧量（BOD）",
       "summary": "理解微生物分解可生物降解物質時的耗氧量，以及有機污染與水體溶氧的關係。",
-      "caption": "五日培養溶氧變化的概念曲線，並非實測數據或標準動力學模型。",
+      "caption": "假設示例：20°C、5日培養，初始 DO 8、末值 3 mg O₂/L；非實測資料。",
       "sections": [
         [
           "科學原理 [1–2]",
@@ -1448,7 +1448,7 @@
     "en": {
       "title": "Biochemical oxygen demand (BOD)",
       "summary": "Understand microbial oxygen consumption and the relationship between biodegradable pollution and dissolved oxygen.",
-      "caption": "Conceptual five-day dissolved-oxygen curve, not observed data or a standard kinetic model.",
+      "caption": "Hypothetical example: 20°C, five days, initial DO 8 and final DO 3 mg O₂/L; not measured data.",
       "sections": [
         [
           "Scientific principles [1–2]",
