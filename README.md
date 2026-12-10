@@ -19,3 +19,7 @@ Check primary sources and formal method references, formulas, dimensions, figure
 
 ## Version history
 0.1.0 — bilingual index, eight environmental categories, three draft articles, original SVGs, step controls, search, pollutant mass-removal calculator, mobile layout.
+
+
+## V0.2.0 — Air Science: Back to Basics (2026-12-10)
+Ten new bilingual topics: basics, PM, NOx, SO2, ozone, CO, VOC, lead, AQHI and standards. Official source links and phase dates; pending human review. Run `python tools/build.py` to regenerate. Educational, not compliance advice.

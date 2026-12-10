@@ -1,5 +1,1461 @@
 [
- {"id":"wet-scrubber","cat":"air","keywords":"洗滌塔 吸收 氣液傳質 packed bed VOC SO2 absorption", "refs":[["US EPA — Wet scrubbers for gaseous control","https://www.epa.gov/air-emissions-monitoring-knowledge-base/monitoring-control-technique-wet-scrubber-gaseous-control"],["US EPA — Packed-bed scrubber technical fact sheet","https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1008OGN.TXT"]],"zh-hk":{"title":"濕式洗滌塔如何運作？","summary":"利用液體與污染氣體接觸，把特定污染物轉移至液相，並可透過化學反應促進去除。","caption":"逆流填料塔概念圖：氣體向上、洗滌液向下。未展示所有安全及控制設備。","steps":[["進氣","污染氣體由塔底進入，向上穿過填料。"],["吸收","噴淋液向下流過填料，增大有效氣液接觸面積。"],["除霧","除霧器截留氣流夾帶的液滴；處理後氣體離開塔頂。"],["循環","洗滌液經泵循環，部分排放並補充新液，控制溶解污染物累積。"]],"sections":[["科學原理 [1–2]","氣體吸收涉及氣相及液相間的傳質。填料增加接觸面積，而濃度與平衡狀態的差異提供傳質推動力。加入適合的反應劑可消耗已吸收的污染物，促進持續吸收，例如鹼液吸收部分酸性氣體。"],["大學程度：傳質概念 [1–2]","簡化局部模型可寫成 N = Kᵧa(y − y*)。N 為單位填料體積的傳質速率，Kᵧa 為體積總傳質係數，y 為氣相莫耳分率，y* 為與液相平衡的氣相莫耳分率；係數的定義須與推動力及單位一致。"],["監測與香港應用 [1]","可從香港工業廢氣或氣味控制的角度理解此技術。壓差、循環液流量及適用的液相 pH 等可反映運作狀態，但不能單獨證明符合排放標準。實際設備及牌照要求須另行核實。"],["限制及常見誤解 [1–2]","水不是萬能吸收劑；低溶解度氣體可能需要其他控制方法。填料塔與文丘里洗滌器並不等同。污染物轉移至液相後，仍須適當處理排污液。"]]},"en":{"title":"How does a wet scrubber work?","summary":"Liquid contacts contaminated gas to transfer selected pollutants into the liquid phase; chemical reactions may enhance removal.","caption":"Conceptual counter-current packed tower. Gas rises while liquid descends. Not a complete engineering or safety drawing.","steps":[["Gas inlet","Contaminated gas enters near the base and rises through the packing."],["Absorption","Liquid flows down over the packing, increasing effective gas–liquid contact area."],["Mist removal","A mist eliminator captures entrained droplets before the outlet gas leaves."],["Recirculation","A pump recirculates liquid; blowdown and makeup control pollutant accumulation."]],"sections":[["Scientific principles [1–2]","Absorption involves mass transfer between gas and liquid. Packing provides contact area, while departure from phase equilibrium supplies the driving force. Suitable reagents can consume absorbed pollutants, sustaining absorption, as in alkaline scrubbing of some acidic gases."],["University-level mass transfer [1–2]","A simplified local expression is N = Kᵧa(y − y*). N is the transfer rate per packing volume, Kᵧa is the volumetric overall mass-transfer coefficient, y is the gas mole fraction and y* is its equilibrium counterpart for the liquid. Coefficient definitions must match the driving force and units."],["Monitoring and Hong Kong context [1]","Industrial emission and odour control in Hong Kong provide useful contexts for this technology. Pressure drop, liquid flow and applicable liquid pH can indicate operation, but do not alone establish compliance. Verify actual equipment and licence requirements separately."],["Limitations and misconceptions [1–2]","Water does not absorb every gas effectively. Packed towers are not equivalent to Venturi scrubbers. Contaminants transferred to the liquid still require appropriate blowdown management."]]}},
- {"id":"sewage-treatment","cat":"water","keywords":"污水廠 活性污泥 CEPT 曝氣 sedimentation wastewater DSD", "refs":[["Hong Kong DSD — Types of sewage treatment facilities","https://www.dsd.gov.hk/EN/Sewerage/Sewage_Treatment_Facilities/Type_of_Sewage_Treatment_Facilities/index.html"],["Hong Kong DSD — Sha Tin Sewage Treatment Works","https://www.dsd.gov.hk/EN/HTML/20512.html"],["Hong Kong DSD — Chemically enhanced primary treatment","https://www.dsd.gov.hk/EN/Sewerage/Technology_Employed/Chemically_Enhanced_Primary_Treatment/index.html"]],"zh-hk":{"title":"污水處理廠如何運作？","summary":"從物理分隔、生物降解到污泥處理，理解污水如何逐步淨化。","caption":"一般活性污泥法流程示意，並非特定香港廠房圖則；消毒及回用視乎設施。","steps":[["隔篩除砂","去除大型雜物及砂粒，保護下游設備。"],["初級沉澱","可沉降固體與部分有機物從水中分離。"],["曝氣","微生物利用氧氣分解可生物降解物質。"],["二級沉澱","分離生物污泥，部分污泥回流，剩餘污泥另行處理。"],["消毒／排放","按設施需要降低病原微生物風險，再排放或進一步處理。"]],"sections":[["物理及生物處理 [1–2]","隔篩與除砂屬預備處理；初級沉澱利用重力移除可沉降物。活性污泥系統以微生物群落及供氧處理有機物，二級沉澱再分離生物固體。回流污泥維持生物量，剩餘污泥需另行處理。"],["大學程度：物質平衡","水力停留時間的簡化估算為 HRT = V/Q，其中 V 為有效液體體積（m³），Q 為流量（m³/h），結果以小時表示。污泥齡與水力停留時間不同；實際停留時間分布受混合和短流影響。"],["香港案例 [2–3]","沙田污水處理廠採用二級處理；昂船洲污水處理廠則採用化學強化一級處理（CEPT），透過投加化學劑改善固體分離。兩者不能視為相同工藝。"],["限制及常見誤解 [1]","清澈出水不代表可直接飲用。不同工藝對溶解污染物、營養鹽及病原體的去除能力不同，須視乎處理級別及用途。"]]},"en":{"title":"How does a sewage treatment works operate?","summary":"Explore physical separation, biological degradation and sludge management in sewage treatment.","caption":"Illustrative conventional activated-sludge process, not a drawing of a particular Hong Kong facility. Disinfection and reuse depend on the site.","steps":[["Screening and grit","Remove large debris and grit to protect downstream equipment."],["Primary settling","Separate settleable solids and some associated organic matter."],["Aeration","Microorganisms use oxygen to degrade biodegradable substances."],["Final settling","Separate biomass, return some sludge and manage surplus sludge separately."],["Disinfection / discharge","Where required, reduce pathogen risk before discharge or further treatment."]],"sections":[["Physical and biological treatment [1–2]","Screening and grit removal precede primary settling, which separates settleable solids by gravity. Activated sludge uses microbial communities and oxygen supply to treat organic material. Final settling separates biomass; return sludge maintains biomass and surplus sludge is managed separately."],["University-level mass balance","Nominal hydraulic retention time is HRT = V/Q, where V is effective liquid volume in m³ and Q is flow in m³/h, yielding hours. Solids retention time is distinct; actual residence-time distributions depend on mixing and short-circuiting."],["Hong Kong examples [2–3]","Sha Tin Sewage Treatment Works uses secondary treatment. Stonecutters Island uses chemically enhanced primary treatment (CEPT), improving solids separation with chemical addition. The processes are not equivalent."],["Limitations and misconceptions [1]","Clear effluent is not necessarily potable. Removal of dissolved pollutants, nutrients and pathogens depends on the treatment level and intended use."]]}},
- {"id":"bod","cat":"water","keywords":"BOD BOD5 生化需氧量 生物需氧量 DO COD 溶氧 oxygen demand", "refs":[["USGS — Biochemical oxygen demand and water","https://www.usgs.gov/water-science-school/science/biochemical-oxygen-demand-bod-and-water"],["USGS — Dissolved oxygen and water","https://www.usgs.gov/water-science-school/science/dissolved-oxygen-and-water"],["Hong Kong DSD — Types of sewage treatment facilities","https://www.dsd.gov.hk/EN/Sewerage/Sewage_Treatment_Facilities/Type_of_Sewage_Treatment_Facilities/index.html"]],"zh-hk":{"title":"生化需氧量（BOD）","summary":"理解微生物分解可生物降解物質時的耗氧量，以及有機污染與水體溶氧的關係。","caption":"五日培養溶氧變化的概念曲線，並非實測數據或標準動力學模型。","sections":[["科學原理 [1–2]","BOD 是在指定測試條件下，微生物活動消耗的氧量指標，通常以 mg O₂/L 表示。BOD₅ 通常指在 20°C、避光培養五日的測定結果；視乎測試方法，也可能包含硝化耗氧。"],["大學程度：簡化計算","對未接種、無其他修正的稀釋樣本，BOD₅ = (D₀ − D₅)/P，其中 D₀、D₅ 為初始及五日後溶氧（mg/L），P 為樣本佔培養瓶液體體積的比例。實際標準方法須考慮接種、空白、適用性及品質控制。"],["環境影響及香港應用 [2–3]","可生物降解有機物增加可能使微生物耗氧增加，令受納水體溶氧下降；實際影響亦取決於流量、復氧、溫度等。香港污水處理的效果可從 BOD 等指標理解。"],["限制及常見誤解 [1]","BOD 不等同 COD，也不是所有有毒物質的濃度。測試結果可能受抑制性物質、培養條件和微生物群落影響。"]]},"en":{"title":"Biochemical oxygen demand (BOD)","summary":"Understand microbial oxygen consumption and the relationship between biodegradable pollution and dissolved oxygen.","caption":"Conceptual five-day dissolved-oxygen curve, not observed data or a standard kinetic model.","sections":[["Scientific principles [1–2]","BOD measures oxygen consumed by microbial activity under specified test conditions, usually in mg O₂/L. BOD₅ commonly refers to incubation for five days at 20°C in darkness. Depending on the method, nitrification can contribute to the measured demand."],["University-level calculation","For an unseeded diluted sample without other corrections, BOD₅ = (D₀ − D₅)/P, where D₀ and D₅ are initial and final dissolved oxygen in mg/L, and P is the sample volume fraction in the bottle. Standard methods require appropriate seed and blank corrections, validity criteria and quality control."],["Environmental impact and Hong Kong context [2–3]","Biodegradable organic matter can increase microbial oxygen demand and reduce dissolved oxygen in receiving waters. Flow, reaeration and temperature also influence the outcome. BOD is among the indicators used to understand sewage treatment performance in Hong Kong."],["Limitations and misconceptions [1]","BOD is not COD or a measure of all toxic contaminants. Inhibitory substances, incubation conditions and microbial communities can influence results."]]}}
+  {
+    "id": "air-basics",
+    "cat": "air",
+    "keywords": "primary secondary emissions 空氣污染 一次 二次 ppm ppb",
+    "refs": [
+      [
+        "EPA – Air pollutant types",
+        "https://www.epa.gov/air-quality-management-process/managing-air-quality-air-pollutant-types"
+      ],
+      [
+        "WHO – Global air quality guidelines 2021",
+        "https://www.who.int/publications/i/item/9789240034228"
+      ],
+      [
+        "HK EPD – AQOs, effective 2025-04-11",
+        "https://www.epd.gov.hk/epd/english/environmentinhk/air/air_quality_objectives/air_quality_objectives.html"
+      ],
+      [
+        "EPA – Reference and equivalent monitoring methods",
+        "https://www.epa.gov/amtic/air-monitoring-methods-criteria-pollutants"
+      ]
+    ],
+    "zh-hk": {
+      "title": "空氣污染基礎：由排放到暴露",
+      "summary": "認識常見污染物、大氣轉化、濃度與風險。",
+      "caption": "原創概念圖，非比例或實測資料。",
+      "diagram": [
+        "污染源",
+        "傳輸／轉化",
+        "人體暴露"
+      ],
+      "sections": [
+        [
+          "基本概念 [1–2]",
+          "空氣污染涉及對健康或環境有害的氣體及氣膠。常見項目有 PM₂.₅、PM₁₀、NO₂、SO₂、O₃、CO 和 Pb；VOC 可是前驅物或有毒物質。一次污染物直接排放，例如 CO 和煙塵；二次污染物由大氣反應產生，例如臭氧、硫酸鹽和硝酸鹽。PM 可同時有兩類來源。"
+        ],
+        [
+          "大學程度：濃度及單位",
+          "排放率（g/s）不等於濃度（µg/m³）或個人劑量。風速、混合高度、反應及降雨影響濃度。理想氣體近似 C(µg/m³)=ppb × M × P/(RT) × 10⁻³；M 為 g/mol，P 為 Pa，T 為 K。25°C、101.325 kPa 時為 ppb × M/24.465，20°C 約為 ppb × M/24.055。PM 不適用氣體換算。"
+        ],
+        [
+          "香港應用 [3–4]",
+          "路邊站反映交通附近環境；一般站反映較廣泛地區。比較數據須看站點、平均時間、採樣方法及完整性。排放限制、室內指引及環境空氣質素標準不能混用。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Air pollution basics: emissions to exposure",
+      "summary": "Understand common pollutants, atmospheric transformation, concentration and risk.",
+      "caption": "Original conceptual diagram; not to scale or measured data.",
+      "diagram": [
+        "Sources",
+        "Transport / chemistry",
+        "Exposure"
+      ],
+      "sections": [
+        [
+          "Fundamentals [1–2]",
+          "Air pollution involves gases and aerosols harmful to health or the environment. Common pollutants include PM₂.₅, PM₁₀, NO₂, SO₂, O₃, CO and Pb; VOCs may be precursors or toxic compounds. Primary pollutants are emitted directly, such as CO and soot; secondary pollutants form through atmospheric reactions, such as ozone, sulfate and nitrate. PM can have both origins."
+        ],
+        [
+          "University level: concentration and units",
+          "Emission rate (g/s) is not concentration (µg/m³) or personal dose. Wind, mixing height, chemistry and rain affect concentration. Ideal-gas approximation: C(µg/m³)=ppb × M × P/(RT) × 10⁻³, where M is g/mol, P is Pa and T is K. At 25°C and 101.325 kPa use ppb × M/24.465; at 20°C about ppb × M/24.055. This gas conversion does not apply to PM."
+        ],
+        [
+          "Hong Kong applications [3–4]",
+          "Roadside stations reflect near-traffic conditions; general stations represent broader areas. Compare site type, averaging time, measurement method and completeness. Emission limits, indoor guidelines and ambient standards are distinct."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "particulate-matter",
+    "cat": "air",
+    "keywords": "PM2.5 PM10 TSP RSP FSP 氣膠 懸浮粒子",
+    "refs": [
+      [
+        "EPA – PM basics",
+        "https://www.epa.gov/pm-pollution/particulate-matter-pm-basics"
+      ],
+      [
+        "EPA – Reference and equivalent monitoring methods",
+        "https://www.epa.gov/amtic/air-monitoring-methods-criteria-pollutants"
+      ],
+      [
+        "HK EPD – AQOs, effective 2025-04-11",
+        "https://www.epd.gov.hk/epd/english/environmentinhk/air/air_quality_objectives/air_quality_objectives.html"
+      ],
+      [
+        "WHO – Global air quality guidelines 2021",
+        "https://www.who.int/publications/i/item/9789240034228"
+      ]
+    ],
+    "zh-hk": {
+      "title": "懸浮粒子：PM₂.₅、PM₁₀ 與 TSP",
+      "summary": "按空氣動力學粒徑分類，理解來源及健康影響。",
+      "caption": "原創概念圖，非比例或實測資料。",
+      "diagram": [
+        "粗粒／細粒",
+        "呼吸道沉積",
+        "心肺影響"
+      ],
+      "sections": [
+        [
+          "粒徑及形成 [1]",
+          "PM 是固體及液滴的混合物，不是單一化合物。PM₂.₅ 是 PM₁₀ 的細粒部分；TSP 是較廣泛的總懸浮粒子採樣指標。道路與建築塵常含粗粒；燃燒直接產生細粒，SO₂、NOₓ、NH₃ 與 VOC 可形成二次氣膠。"
+        ],
+        [
+          "健康機制 [1,4]",
+          "細粒可深入肺部，沉積也受形狀、密度與呼吸模式影響。氧化應激與炎症是可能機制，暴露與心肺疾病風險相關；粒徑不能單獨決定毒性。"
+        ],
+        [
+          "測量與控制 [1–3]",
+          "重量法以濾膜增重除以採氣體積計算濃度；連續監測可採認可等效方法。光學感測器受濕度及粒子性質影響。源頭抑塵、袋濾器、靜電除塵及合適濾網可控制粒子。香港稱 PM₁₀ 為 RSP、PM₂.₅ 為 FSP。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Particulate matter: PM₂.₅, PM₁₀ and TSP",
+      "summary": "Understand aerodynamic size fractions, sources and health effects.",
+      "caption": "Original conceptual diagram; not to scale or measured data.",
+      "diagram": [
+        "Coarse / fine PM",
+        "Airway deposition",
+        "Cardiopulmonary effects"
+      ],
+      "sections": [
+        [
+          "Size and formation [1]",
+          "PM is a mixture of solids and droplets, not one compound. PM₂.₅ is the fine fraction of PM₁₀; TSP is a broader suspended-particle sampling metric. Road and construction dust often contain coarse particles; combustion emits fine particles, and SO₂, NOₓ, NH₃ and VOCs can form secondary aerosols."
+        ],
+        [
+          "Health mechanisms [1,4]",
+          "Fine particles can penetrate deep into the lungs; deposition also depends on shape, density and breathing pattern. Oxidative stress and inflammation are plausible mechanisms, and exposure is associated with cardiopulmonary risk. Size alone does not determine toxicity."
+        ],
+        [
+          "Measurement and control [1–3]",
+          "Gravimetry divides filter mass gain by sampled air volume; designated equivalent methods can monitor continuously. Optical sensors are affected by humidity and particle properties. Dust suppression, fabric filters, electrostatic precipitators and suitable filtration control particles. Hong Kong uses RSP for PM₁₀ and FSP for PM₂.₅."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "nitrogen-oxides",
+    "cat": "air",
+    "keywords": "NO NO2 NOx 二氧化氮 氮氧化物",
+    "refs": [
+      [
+        "EPA – NO₂ basics",
+        "https://www.epa.gov/no2-pollution/basic-information-about-no2"
+      ],
+      [
+        "EPA – Ground-level ozone basics",
+        "https://www.epa.gov/ground-level-ozone-pollution/ground-level-ozone-basics"
+      ],
+      [
+        "EPA – Reference and equivalent monitoring methods",
+        "https://www.epa.gov/amtic/air-monitoring-methods-criteria-pollutants"
+      ],
+      [
+        "HK EPD – AQOs, effective 2025-04-11",
+        "https://www.epd.gov.hk/epd/english/environmentinhk/air/air_quality_objectives/air_quality_objectives.html"
+      ]
+    ],
+    "zh-hk": {
+      "title": "氮氧化物 NOₓ 與二氧化氮 NO₂",
+      "summary": "從高溫燃燒到光化學反應。",
+      "caption": "原創概念圖，非比例或實測資料。",
+      "diagram": [
+        "高溫燃燒",
+        "NO → NO₂",
+        "臭氧／硝酸鹽"
+      ],
+      "sections": [
+        [
+          "來源 [1]",
+          "NOₓ 一般指 NO 與 NO₂ 的總和，報告可按 NO₂ 等效質量表達。高溫燃燒形成 NO，排放後可被 O₃ 等氧化為 NO₂。"
+        ],
+        [
+          "大學程度：化學 [1–2]",
+          "NO₂ + hν → NO + O；O + O₂ + M → O₃ + M；NO + O₃ → NO₂ + O₂。單純循環無持續淨臭氧生成；VOC 氧化形成過氧自由基，可將 NO 轉為 NO₂ 而不消耗 O₃。NOₓ 亦可形成硝酸鹽微粒。"
+        ],
+        [
+          "健康及控制 [1,3–4]",
+          "NO₂ 刺激氣道，可能加重哮喘。化學發光法是典型監測方法，須控制轉換干擾。低氮燃燒、催化轉換器、SCR 可減排。香港路邊 NO₂ 受交通及大氣化學影響；NO₂ 環境標準不等於 NOₓ 排放限值。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Nitrogen oxides (NOₓ) and nitrogen dioxide (NO₂)",
+      "summary": "From high-temperature combustion to photochemistry.",
+      "caption": "Original conceptual diagram; not to scale or measured data.",
+      "diagram": [
+        "Combustion",
+        "NO → NO₂",
+        "Ozone / nitrate"
+      ],
+      "sections": [
+        [
+          "Sources [1]",
+          "NOₓ generally means NO plus NO₂; reporting may use NO₂-equivalent mass. High-temperature combustion forms NO, which can be oxidised to NO₂ by ozone and other oxidants."
+        ],
+        [
+          "University level: chemistry [1–2]",
+          "NO₂ + hν → NO + O; O + O₂ + M → O₃ + M; NO + O₃ → NO₂ + O₂. This cycle alone does not sustain net ozone production; peroxy radicals from VOC oxidation convert NO to NO₂ without consuming O₃. NOₓ also contributes to nitrate particles."
+        ],
+        [
+          "Health and control [1,3–4]",
+          "NO₂ irritates airways and may aggravate asthma. Chemiluminescence is a typical monitoring method with converter-interference control. Low-NOₓ burners, catalytic converters and SCR reduce emissions. Roadside NO₂ reflects traffic and chemistry; ambient NO₂ standards are not NOₓ emission limits."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "sulphur-dioxide",
+    "cat": "air",
+    "keywords": "SO2 SOx 二氧化硫 酸雨 脫硫",
+    "refs": [
+      [
+        "EPA – SO₂ basics",
+        "https://www.epa.gov/so2-pollution/sulfur-dioxide-basics"
+      ],
+      [
+        "EPA – Reference and equivalent monitoring methods",
+        "https://www.epa.gov/amtic/air-monitoring-methods-criteria-pollutants"
+      ],
+      [
+        "HK EPD – AQOs, effective 2025-04-11",
+        "https://www.epd.gov.hk/epd/english/environmentinhk/air/air_quality_objectives/air_quality_objectives.html"
+      ],
+      [
+        "WHO – Global air quality guidelines 2021",
+        "https://www.who.int/publications/i/item/9789240034228"
+      ]
+    ],
+    "zh-hk": {
+      "title": "二氧化硫 SO₂",
+      "summary": "含硫燃料、酸性沉降、硫酸鹽及洗滌塔。",
+      "caption": "原創概念圖，非比例或實測資料。",
+      "diagram": [
+        "含硫燃料",
+        "SO₂",
+        "硫酸鹽／沉降"
+      ],
+      "sections": [
+        [
+          "來源與形成 [1]",
+          "含硫燃料及部分工業過程排出 SO₂，簡化反應 S + O₂ → SO₂。SO₂ 經氣相或雲滴氧化可形成硫酸及硫酸鹽氣膠，參與酸性沉降。"
+        ],
+        [
+          "健康與測量 [1–2,4]",
+          "短期暴露可刺激氣道，引起支氣管收縮，哮喘人士較敏感。紫外線螢光法為常見監測原理，須依認可方法校準。"
+        ],
+        [
+          "香港控制 [1,3]",
+          "低硫燃料減少源頭排放；濕式脫硫利用氣液吸收及反應，石灰石系統在適當氧化下可形成石膏。香港有 10 分鐘及 24 小時 AQO，不可互換。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Sulphur dioxide (SO₂)",
+      "summary": "Sulphur-containing fuels, acidic deposition, sulfate and scrubbers.",
+      "caption": "Original conceptual diagram; not to scale or measured data.",
+      "diagram": [
+        "Sulphur in fuel",
+        "SO₂",
+        "Sulfate / deposition"
+      ],
+      "sections": [
+        [
+          "Sources and formation [1]",
+          "Sulphur-containing fuels and some industrial processes emit SO₂; simplified reaction S + O₂ → SO₂. Gas-phase or cloud-water oxidation produces sulfuric acid and sulfate aerosol, contributing to acidic deposition."
+        ],
+        [
+          "Health and measurement [1–2,4]",
+          "Short-term exposure can irritate airways and cause bronchoconstriction, particularly in asthma. UV fluorescence is a common monitoring principle requiring approved methods and calibration."
+        ],
+        [
+          "Hong Kong control [1,3]",
+          "Low-sulphur fuel reduces emissions; wet desulphurisation uses absorption and reaction. Limestone systems can form gypsum under suitable oxidation. Hong Kong has 10-minute and 24-hour AQOs, which are not interchangeable."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ground-level-ozone",
+    "cat": "air",
+    "keywords": "O3 VOC NOx 臭氧 光化學煙霧",
+    "refs": [
+      [
+        "EPA – Ground-level ozone basics",
+        "https://www.epa.gov/ground-level-ozone-pollution/ground-level-ozone-basics"
+      ],
+      [
+        "EPA – NO₂ basics",
+        "https://www.epa.gov/no2-pollution/basic-information-about-no2"
+      ],
+      [
+        "EPA – Technical overview of VOCs",
+        "https://www.epa.gov/indoor-air-quality-iaq/technical-overview-volatile-organic-compounds"
+      ],
+      [
+        "HK EPD – AQOs, effective 2025-04-11",
+        "https://www.epd.gov.hk/epd/english/environmentinhk/air/air_quality_objectives/air_quality_objectives.html"
+      ]
+    ],
+    "zh-hk": {
+      "title": "近地面臭氧 O₃",
+      "summary": "晴天也可能出現的二次污染。",
+      "caption": "原創概念圖，非比例或實測資料。",
+      "diagram": [
+        "NOₓ + VOC",
+        "陽光／自由基",
+        "O₃"
+      ],
+      "sections": [
+        [
+          "臭氧的兩面性 [1]",
+          "平流層臭氧吸收紫外線；近地面臭氧具氧化性，主要由 NOₓ、VOC 與陽光參與的光化學反應形成，不是車輛直接大量排放的污染物。"
+        ],
+        [
+          "非線性反應 [1–3]",
+          "NO₂ 光解促進 O₃ 形成，NO 可消耗 O₃；VOC 氧化的過氧自由基促進淨生成。不同地區對 NOₓ 及 VOC 敏感性不同，單一前驅物減排不一定令局部臭氧立即下降。"
+        ],
+        [
+          "健康、監測及香港 [1,4]",
+          "臭氧可引起氣道炎症、肺功能下降及哮喘症狀，亦傷害植物。UV 吸收法是典型量度原理；區域輸送、陽光及風場影響香港臭氧。香港設 8 小時及高峰季節 AQO。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Ground-level ozone (O₃)",
+      "summary": "Secondary pollution that can occur on sunny days.",
+      "caption": "Original conceptual diagram; not to scale or measured data.",
+      "diagram": [
+        "NOₓ + VOCs",
+        "Sunlight / radicals",
+        "O₃"
+      ],
+      "sections": [
+        [
+          "Two roles [1]",
+          "Stratospheric ozone absorbs ultraviolet radiation; ground-level ozone is an oxidising pollutant formed largely through sunlight-driven NOₓ/VOC chemistry, not directly emitted in large quantities by vehicles."
+        ],
+        [
+          "Nonlinear chemistry [1–3]",
+          "NO₂ photolysis forms ozone; NO consumes ozone. Peroxy radicals from VOC oxidation promote net formation. Sensitivity to NOₓ and VOCs differs by location, so cutting one precursor does not guarantee immediate local decreases."
+        ],
+        [
+          "Health, monitoring and Hong Kong [1,4]",
+          "Ozone can cause airway inflammation, reduced lung function and asthma symptoms, and harm vegetation. UV absorption is a typical measurement principle. Regional transport, sunlight and wind influence Hong Kong ozone. Hong Kong has eight-hour and peak-season AQOs."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "carbon-monoxide",
+    "cat": "air",
+    "keywords": "CO CO2 一氧化碳 燃燒",
+    "refs": [
+      [
+        "EPA – CO basics",
+        "https://www.epa.gov/co-pollution/basic-information-about-carbon-monoxide-co-outdoor-air-pollution"
+      ],
+      [
+        "EPA – Reference and equivalent monitoring methods",
+        "https://www.epa.gov/amtic/air-monitoring-methods-criteria-pollutants"
+      ],
+      [
+        "HK EPD – AQOs, effective 2025-04-11",
+        "https://www.epd.gov.hk/epd/english/environmentinhk/air/air_quality_objectives/air_quality_objectives.html"
+      ],
+      [
+        "WHO – Global air quality guidelines 2021",
+        "https://www.who.int/publications/i/item/9789240034228"
+      ]
+    ],
+    "zh-hk": {
+      "title": "一氧化碳 CO",
+      "summary": "不完全燃燒與血液攜氧。",
+      "caption": "原創概念圖，非比例或實測資料。",
+      "diagram": [
+        "不完全燃燒",
+        "CO + Hb",
+        "供氧下降"
+      ],
+      "sections": [
+        [
+          "形成 [1]",
+          "燃料不完全氧化可生成 CO，例如 2C + O₂ → 2CO。車輛、燃氣設備及炭火可成為來源。CO 無色無味，與 CO₂ 的化學及健康作用不同。"
+        ],
+        [
+          "毒理機制 [1,4]",
+          "CO 與血紅蛋白結合成碳氧血紅蛋白，影響氧氣運輸及組織供氧；高濃度暴露可致命，不能靠氣味辨識。"
+        ],
+        [
+          "監測及生活應用 [2–3]",
+          "環境監測常用非分散紅外線（NDIR）。家用 CO 警報器有獨立警報標準，不能用 AQO 代替。勿在密閉空間使用炭火或燃燒設備。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Carbon monoxide (CO)",
+      "summary": "Incomplete combustion and blood oxygen transport.",
+      "caption": "Original conceptual diagram; not to scale or measured data.",
+      "diagram": [
+        "Incomplete combustion",
+        "CO + Hb",
+        "Reduced oxygen delivery"
+      ],
+      "sections": [
+        [
+          "Formation [1]",
+          "Incomplete fuel oxidation produces CO, e.g. 2C + O₂ → 2CO. Vehicles, gas appliances and charcoal can be sources. CO is colourless and odourless and differs from CO₂ in chemistry and health effects."
+        ],
+        [
+          "Toxicology [1,4]",
+          "CO binds haemoglobin to form carboxyhaemoglobin, impairing oxygen transport and tissue delivery. High exposure may be fatal; smell cannot detect it."
+        ],
+        [
+          "Monitoring and daily life [2–3]",
+          "Ambient monitoring commonly uses non-dispersive infrared (NDIR). Domestic CO alarms have separate alarm standards; AQOs are not alarm thresholds. Do not use charcoal or combustion devices in enclosed spaces."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "volatile-organic-compounds",
+    "cat": "air",
+    "keywords": "VOC TVOC HCHO formaldehyde benzene 甲醛 苯",
+    "refs": [
+      [
+        "EPA – Technical overview of VOCs",
+        "https://www.epa.gov/indoor-air-quality-iaq/technical-overview-volatile-organic-compounds"
+      ],
+      [
+        "EPA – VOCs and indoor air quality",
+        "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality"
+      ],
+      [
+        "EPA – Ground-level ozone basics",
+        "https://www.epa.gov/ground-level-ozone-pollution/ground-level-ozone-basics"
+      ],
+      [
+        "HK IAQ – Certification scheme",
+        "https://www.iaq.gov.hk/en/iaq_certification_scheme/background.html"
+      ]
+    ],
+    "zh-hk": {
+      "title": "VOC、TVOC、甲醛與苯",
+      "summary": "有機氣態污染物與室內、室外標準的區別。",
+      "caption": "原創概念圖，非比例或實測資料。",
+      "diagram": [
+        "溶劑／產品",
+        "VOC 混合物",
+        "暴露／二次污染"
+      ],
+      "sections": [
+        [
+          "定義及來源 [1–2]",
+          "VOC 是一組揮發性有機化合物，法規定義因用途不同；室外光化學管制不一定等同室內量度。溶劑、油漆、清潔用品、家具、燃燒與植物均可排放不同 VOC。"
+        ],
+        [
+          "TVOC 與毒理 [1–3]",
+          "TVOC 是依方法、成分範圍及校準定義的總量指標，不代表每種成分毒性相同。甲醛、苯須個別評估；苯有致癌風險。VOC 亦是臭氧及二次有機氣膠前驅物。"
+        ],
+        [
+          "監測及控制 [1–4]",
+          "吸附採樣配合氣相色譜可分析成分；PID 或金屬氧化物感測器讀數受校準、濕度及成分影響。優先源頭替代及適當通風；活性碳容量有限，HEPA 並非氣態 VOC 通用去除方式。香港辦公室及公眾場所自願 IAQ 檢定不同於室外 AQO。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "VOCs, TVOC, formaldehyde and benzene",
+      "summary": "Organic gaseous pollutants and the distinction between indoor and outdoor criteria.",
+      "caption": "Original conceptual diagram; not to scale or measured data.",
+      "diagram": [
+        "Solvents / products",
+        "VOC mixture",
+        "Exposure / secondary pollution"
+      ],
+      "sections": [
+        [
+          "Definition and sources [1–2]",
+          "VOCs are volatile organic compounds; regulatory definitions differ by purpose. Outdoor photochemical regulation may differ from indoor measurements. Solvents, paints, cleaners, furniture, combustion and plants emit different VOCs."
+        ],
+        [
+          "TVOC and toxicology [1–3]",
+          "TVOC is an aggregate metric defined by analytical method, compound range and calibration. Constituents do not have equal toxicity. Formaldehyde and benzene require individual assessment; benzene is carcinogenic. VOCs also act as ozone and secondary organic aerosol precursors."
+        ],
+        [
+          "Monitoring and control [1–4]",
+          "Sorbent sampling and gas chromatography can identify constituents; PID or metal-oxide readings depend on calibration, humidity and composition. Prioritise source substitution and ventilation. Activated carbon has finite capacity; HEPA is not general gas-phase VOC removal. Hong Kong's voluntary office/public-place IAQ certification is distinct from outdoor AQOs."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "lead-air-pollution",
+    "cat": "air",
+    "keywords": "Pb 鉛 重金屬 TSP",
+    "refs": [
+      [
+        "EPA – Lead air pollution",
+        "https://www.epa.gov/lead-air-pollution/basic-information-about-lead-air-pollution"
+      ],
+      [
+        "EPA – Reference and equivalent monitoring methods",
+        "https://www.epa.gov/amtic/air-monitoring-methods-criteria-pollutants"
+      ],
+      [
+        "HK EPD – AQOs, effective 2025-04-11",
+        "https://www.epd.gov.hk/epd/english/environmentinhk/air/air_quality_objectives/air_quality_objectives.html"
+      ],
+      [
+        "US EPA – NAAQS",
+        "https://www.epa.gov/criteria-air-pollutants/naaqs-table"
+      ]
+    ],
+    "zh-hk": {
+      "title": "空氣中的鉛 Pb",
+      "summary": "粒子沉降、神經毒性及多途徑暴露。",
+      "caption": "原創概念圖，非比例或實測資料。",
+      "diagram": [
+        "含鉛排放",
+        "粒子沉降",
+        "吸入／攝入"
+      ],
+      "sections": [
+        [
+          "來源與行為 [1]",
+          "鉛常與粒子相關，源自金屬加工、含鉛物料處理及污染塵土再懸浮。鉛是元素，不會像有機物般生物降解；沉降後可污染土壤及室內塵。"
+        ],
+        [
+          "健康與量度 [1–2]",
+          "可經吸入或攝入進入人體，兒童神經發育尤其敏感。採樣濾膜經實驗室分析可測量鉛質量；單靠空氣濃度不能判斷個人血鉛。"
+        ],
+        [
+          "標準 [3–4]",
+          "香港年均 0.5 µg/m³；美國 0.15 µg/m³ 為三年內連續三個月平均的最高值。採樣粒徑及平均時間不同，不可直接判定相對嚴格程度。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Airborne lead (Pb)",
+      "summary": "Particle deposition, neurotoxicity and multiple exposure routes.",
+      "caption": "Original conceptual diagram; not to scale or measured data.",
+      "diagram": [
+        "Lead emissions",
+        "Particle deposition",
+        "Inhalation / ingestion"
+      ],
+      "sections": [
+        [
+          "Sources and behaviour [1]",
+          "Lead commonly occurs in particles from metal processing, lead-containing material handling and resuspended contaminated dust. As an element it does not biodegrade like organic compounds; deposition can contaminate soil and indoor dust."
+        ],
+        [
+          "Health and measurement [1–2]",
+          "Lead enters through inhalation or ingestion; children's neurological development is especially vulnerable. Laboratory analysis of sampling filters can measure lead mass; ambient concentration alone cannot determine blood lead."
+        ],
+        [
+          "Standards [3–4]",
+          "Hong Kong annual 0.5 µg/m³ differs from US 0.15 µg/m³ based on the maximum consecutive three-month mean within three years. Sampling fractions and averaging periods may differ; direct stringency ranking is inappropriate."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "aqhi",
+    "cat": "air",
+    "keywords": "AQHI AQI AQO 空氣質素健康指數",
+    "refs": [
+      [
+        "EPD – AQHI calculation",
+        "https://www.aqhi.gov.hk/en/what-is-aqhi/about-aqhi77ba.html?start=1"
+      ],
+      [
+        "EPD – AQHI FAQ, coefficients updated 2025-03-22",
+        "https://www.aqhi.gov.hk/en/what-is-aqhi/faqs.html"
+      ],
+      [
+        "HK EPD – AQOs, effective 2025-04-11",
+        "https://www.epd.gov.hk/epd/english/environmentinhk/air/air_quality_objectives/air_quality_objectives.html"
+      ]
+    ],
+    "zh-hk": {
+      "title": "香港空氣質素健康指數 AQHI",
+      "summary": "監測濃度如何轉為短期健康風險資訊。",
+      "caption": "原創概念圖，非比例或實測資料。",
+      "diagram": [
+        "監測濃度",
+        "3 小時移動平均",
+        "健康風險級別"
+      ],
+      "sections": [
+        [
+          "計算 [1–2]",
+          "AQHI 使用 O₃、NO₂、SO₂ 及 PM₁₀ 或 PM₂.₅（選較高風險貢獻）的三小時移動平均濃度，估算累積健康風險。系數於 2025 年 3 月 22 日更新，詳見官方 FAQ。"
+        ],
+        [
+          "風險及標準 [1–3]",
+          "1–3 低、4–6 中、7 高、8–10 甚高、10+ 嚴重。AQHI 是短期健康風險溝通工具，AQO 是環境質素目標；美國及內地 AQI 的算法不同。低 AQHI 不代表全年 AQO 合規。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Hong Kong Air Quality Health Index (AQHI)",
+      "summary": "How monitoring concentrations become short-term health risk information.",
+      "caption": "Original conceptual diagram; not to scale or measured data.",
+      "diagram": [
+        "Concentrations",
+        "3-hour moving mean",
+        "Health risk category"
+      ],
+      "sections": [
+        [
+          "Calculation [1–2]",
+          "AQHI uses three-hour moving mean concentrations of O₃, NO₂, SO₂ and PM₁₀ or PM₂.₅ (higher risk contribution) to estimate combined health risk. Coefficients were updated on 22 March 2025; see official FAQs."
+        ],
+        [
+          "Risk and standards [1–3]",
+          "1–3 low, 4–6 moderate, 7 high, 8–10 very high and 10+ serious. AQHI communicates short-term health risk; AQOs are ambient objectives. US and Mainland AQI algorithms differ. Low AQHI does not establish annual AQO compliance."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "air-quality-standards",
+    "cat": "air",
+    "keywords": "AQO NAAQS EU GB3095 2026 WHO 美標 歐標 國標 空氣質素標準",
+    "refs": [
+      [
+        "HK EPD – AQOs, effective 2025-04-11",
+        "https://www.epd.gov.hk/epd/english/environmentinhk/air/air_quality_objectives/air_quality_objectives.html"
+      ],
+      [
+        "US EPA – NAAQS",
+        "https://www.epa.gov/criteria-air-pollutants/naaqs-table"
+      ],
+      [
+        "European Commission – Air quality standards",
+        "https://environment.ec.europa.eu/topics/air/air-quality/eu-air-quality-standards_en"
+      ],
+      [
+        "EUR-Lex – Directive (EU) 2024/2881",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024L2881"
+      ],
+      [
+        "MEE – GB 3095—2026, Tables 1–2",
+        "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqhjzlbz/202602/t20260225_1144419.shtml"
+      ],
+      [
+        "WHO – Global air quality guidelines 2021",
+        "https://www.who.int/publications/i/item/9789240034228"
+      ]
+    ],
+    "zh-hk": {
+      "title": "環境空氣質素標準：香港、美國、歐盟、國標與 WHO",
+      "summary": "現行及未來標準、平均時間、統計形式與官方來源。",
+      "caption": "原創概念圖，非比例或實測資料。",
+      "diagram": [
+        "濃度",
+        "平均／統計",
+        "合規框架"
+      ],
+      "sections": [
+        [
+          "適用範圍與版本 [1–6]",
+          "香港 AQO 2025-04-11 生效。美國列最新已制定的主要健康 NAAQS，部分地區仍有舊標準義務。歐盟 2024/2881 指令轉置期限 2026-12-11，2030 起較嚴值分列。GB 3095—2026 於 2026-03-01 生效，表1過渡期至 2030-12-31，2031-01-01 起正式限值。WHO 2021 是健康指引而非法規。"
+        ],
+        [
+          "讀表方法 [1–6]",
+          "除 CO（mg/m³）及保留美國原氣體單位 ppm／ppb 外，數值均為 µg/m³。— 表示本表沒有同一平均時間數值，非不受管制。中國一級適用特別保護區，二級包括住宅、商業、工業及農村；地方可更嚴。EU 臭氧為目標值，其他所列為限值。"
+        ],
+        [
+          "達標統計 [1–5]",
+          "香港括號為每年容許超標次數。美國 PM₂.₅ 日均用三年平均第98百分位、年均用三年平均；PM₁₀ 日均平均每年最多一次超標（3年）；NO₂ 小時為每日最高小時值第98百分位（三年平均）；SO₂ 小時為第99百分位（三年平均）；O₃ 為每年第四高每日最高八小時值（三年平均）；CO 每年最多超標一次；Pb 為三年內最高連續三月平均。EU 括號為容許超標日／小時，臭氧按三年平均。國標須參考數據有效性及適用評價規範。"
+        ],
+        [
+          "參比狀態與其他項目 [1–6]",
+          "香港氣體按 293 K、101.325 kPa；國標氣體按 298.15 K、101.325 kPa，粒子按監測時狀態。美國原單位保留。GB 表2另列 TSP、NOₓ、Pb、苯並[a]芘；實施方式及 NOₓ 過渡期見原文。EU 另列苯、As、Cd、Ni、苯並[a]芘等；HK AQO、US NAAQS 沒有通用 TVOC 限值。室內、職業及排放限值另屬不同體系。"
+        ]
+      ],
+      "table": {
+        "title": "主要指標比較（核對日期 2026-12-10）",
+        "headers": [
+          "污染物",
+          "平均時間",
+          "香港 [1]",
+          "美國 [2]",
+          "歐盟至2029 [3–4]",
+          "歐盟2030 [3–4]",
+          "國標過渡一／二級 [5]",
+          "國標2031一／二級 [5]",
+          "WHO 2021 [6]"
+        ],
+        "rows": [
+          [
+            "PM₂.₅",
+            "年均",
+            "15",
+            "9.0",
+            "25",
+            "10",
+            "15 / 30",
+            "10 / 25",
+            "5"
+          ],
+          [
+            "PM₂.₅",
+            "24 h",
+            "37.5 (18)",
+            "35",
+            "—",
+            "25 (18d)",
+            "35 / 60",
+            "25 / 50",
+            "15"
+          ],
+          [
+            "PM₁₀",
+            "年均",
+            "30",
+            "—",
+            "40",
+            "20",
+            "40 / 60",
+            "20 / 50",
+            "15"
+          ],
+          [
+            "PM₁₀",
+            "24 h",
+            "75 (9)",
+            "150",
+            "50 (35d)",
+            "45 (18d)",
+            "50 / 120",
+            "50 / 100",
+            "45"
+          ],
+          [
+            "NO₂",
+            "年均",
+            "40",
+            "53 ppb",
+            "40",
+            "20",
+            "40 / 40",
+            "30 / 30",
+            "10"
+          ],
+          [
+            "NO₂",
+            "24 h",
+            "120 (9)",
+            "—",
+            "—",
+            "50 (18d)",
+            "80 / 80",
+            "50 / 50",
+            "25"
+          ],
+          [
+            "NO₂",
+            "1 h",
+            "200 (18)",
+            "100 ppb",
+            "200 (18h)",
+            "200 (3h)",
+            "200 / 200",
+            "200 / 200",
+            "—"
+          ],
+          [
+            "SO₂",
+            "年均",
+            "—",
+            "—",
+            "—",
+            "20",
+            "20 / 60",
+            "20 / 20",
+            "—"
+          ],
+          [
+            "SO₂",
+            "24 h",
+            "40 (3)",
+            "—",
+            "125 (3d)",
+            "50 (18d)",
+            "50 / 150",
+            "50 / 50",
+            "40"
+          ],
+          [
+            "SO₂",
+            "1 h",
+            "—",
+            "75 ppb",
+            "350 (24h)",
+            "350 (3h)",
+            "150 / 500",
+            "150 / 150",
+            "—"
+          ],
+          [
+            "SO₂",
+            "10 min",
+            "500 (3)",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "O₃",
+            "8 h",
+            "160 (9)",
+            "0.070 ppm",
+            "120 (25d)",
+            "120 (18d)",
+            "100 / 160",
+            "100 / 160",
+            "100"
+          ],
+          [
+            "O₃",
+            "高峰季節",
+            "100",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "60"
+          ],
+          [
+            "O₃",
+            "1 h",
+            "—",
+            "—",
+            "—",
+            "—",
+            "160 / 200",
+            "160 / 200",
+            "—"
+          ],
+          [
+            "CO",
+            "24 h",
+            "4 mg/m³ (0)",
+            "—",
+            "—",
+            "4 mg/m³ (18d)",
+            "4 / 4 mg/m³",
+            "4 / 4 mg/m³",
+            "4 mg/m³"
+          ],
+          [
+            "CO",
+            "8 h",
+            "10 mg/m³ (0)",
+            "9 ppm",
+            "10 mg/m³",
+            "10 mg/m³",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "CO",
+            "1 h",
+            "30 mg/m³ (0)",
+            "35 ppm",
+            "—",
+            "—",
+            "10 / 10 mg/m³",
+            "10 / 10 mg/m³",
+            "—"
+          ],
+          [
+            "Pb",
+            "年均",
+            "0.5",
+            "—",
+            "0.5",
+            "0.5",
+            "0.5 / 0.5*",
+            "0.5 / 0.5*",
+            "—"
+          ],
+          [
+            "Pb",
+            "3 個月滾動",
+            "—",
+            "0.15",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "Pb",
+            "季均",
+            "—",
+            "—",
+            "—",
+            "—",
+            "1 / 1*",
+            "1 / 1*",
+            "—"
+          ]
+        ],
+        "note": "* 鉛屬 GB 表2其他項目，並非表1分期項目，實施方式須核對。O₃ 8小時的每日最高值及統計形式因框架而異。WHO 日均及8小時值一般採第99百分位（每年約3–4天）。未列 WHO 2005 其他短時指引、美國次級標準及歐盟長期臭氧目標。原文優先。"
+      }
+    },
+    "en": {
+      "title": "Ambient air quality standards: Hong Kong, US, EU, Mainland China and WHO",
+      "summary": "Current and future levels, averaging periods, statistical forms and official sources.",
+      "caption": "Original conceptual diagram; not to scale or measured data.",
+      "diagram": [
+        "Concentration",
+        "Averaging / statistics",
+        "Compliance framework"
+      ],
+      "sections": [
+        [
+          "Scope and versions [1–6]",
+          "Hong Kong AQOs effective 2025-04-11. US latest established primary NAAQS; some older obligations remain in certain areas. EU Directive 2024/2881 transposition deadline 2026-12-11; stricter 2030 levels shown separately. GB 3095—2026 effective 2026-03-01, Table 1 transition through 2030-12-31, final limits from 2031-01-01. WHO 2021 is health guidance, not law."
+        ],
+        [
+          "Reading the table [1–6]",
+          "Values are µg/m³ except CO (mg/m³) and US original gas units ppm/ppb. — means no value shown for that averaging period, not absence of regulation. Mainland Grade I applies to special protection areas; Grade II includes residential, commercial, industrial and rural areas; local rules may be stricter. EU ozone is a target value; other EU entries are limit values."
+        ],
+        [
+          "Compliance statistics [1–5]",
+          "HK parentheses give permitted annual exceedances. US PM₂.₅ daily uses the 98th percentile averaged over three years; annual is a three-year mean. PM₁₀ permits one exceedance per year averaged over three years. NO₂ hourly uses the 98th percentile of daily maxima (three-year average); SO₂ hourly uses the 99th percentile (three-year average); O₃ the annual fourth-highest daily maximum eight-hour value (three-year average); CO permits one exceedance per year; Pb uses the maximum consecutive three-month mean over three years. EU parentheses denote allowed exceedance days/hours, ozone averaged over three years. Consult Mainland data validity and assessment rules."
+        ],
+        [
+          "Reference conditions and other pollutants [1–6]",
+          "HK gases use 293 K and 101.325 kPa; GB gases use 298.15 K and 101.325 kPa, particles at monitoring conditions. US original units retained. GB Table 2 includes TSP, NOₓ, Pb and benzo[a]pyrene; consult implementation and NOₓ transition. EU also lists benzene, As, Cd, Ni and benzo[a]pyrene. HK AQOs and US NAAQS lack a general TVOC limit. Indoor, occupational and emission criteria are separate."
+        ]
+      ],
+      "table": {
+        "title": "Key pollutant comparison (checked 2026-12-10)",
+        "headers": [
+          "Pollutant",
+          "Period",
+          "Hong Kong [1]",
+          "US [2]",
+          "EU through 2029 [3–4]",
+          "EU 2030 [3–4]",
+          "GB transition I/II [5]",
+          "GB 2031 I/II [5]",
+          "WHO 2021 [6]"
+        ],
+        "rows": [
+          [
+            "PM₂.₅",
+            "annual",
+            "15",
+            "9.0",
+            "25",
+            "10",
+            "15 / 30",
+            "10 / 25",
+            "5"
+          ],
+          [
+            "PM₂.₅",
+            "24 h",
+            "37.5 (18)",
+            "35",
+            "—",
+            "25 (18d)",
+            "35 / 60",
+            "25 / 50",
+            "15"
+          ],
+          [
+            "PM₁₀",
+            "annual",
+            "30",
+            "—",
+            "40",
+            "20",
+            "40 / 60",
+            "20 / 50",
+            "15"
+          ],
+          [
+            "PM₁₀",
+            "24 h",
+            "75 (9)",
+            "150",
+            "50 (35d)",
+            "45 (18d)",
+            "50 / 120",
+            "50 / 100",
+            "45"
+          ],
+          [
+            "NO₂",
+            "annual",
+            "40",
+            "53 ppb",
+            "40",
+            "20",
+            "40 / 40",
+            "30 / 30",
+            "10"
+          ],
+          [
+            "NO₂",
+            "24 h",
+            "120 (9)",
+            "—",
+            "—",
+            "50 (18d)",
+            "80 / 80",
+            "50 / 50",
+            "25"
+          ],
+          [
+            "NO₂",
+            "1 h",
+            "200 (18)",
+            "100 ppb",
+            "200 (18h)",
+            "200 (3h)",
+            "200 / 200",
+            "200 / 200",
+            "—"
+          ],
+          [
+            "SO₂",
+            "annual",
+            "—",
+            "—",
+            "—",
+            "20",
+            "20 / 60",
+            "20 / 20",
+            "—"
+          ],
+          [
+            "SO₂",
+            "24 h",
+            "40 (3)",
+            "—",
+            "125 (3d)",
+            "50 (18d)",
+            "50 / 150",
+            "50 / 50",
+            "40"
+          ],
+          [
+            "SO₂",
+            "1 h",
+            "—",
+            "75 ppb",
+            "350 (24h)",
+            "350 (3h)",
+            "150 / 500",
+            "150 / 150",
+            "—"
+          ],
+          [
+            "SO₂",
+            "10 min",
+            "500 (3)",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "O₃",
+            "8 h",
+            "160 (9)",
+            "0.070 ppm",
+            "120 (25d)",
+            "120 (18d)",
+            "100 / 160",
+            "100 / 160",
+            "100"
+          ],
+          [
+            "O₃",
+            "peak season",
+            "100",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "60"
+          ],
+          [
+            "O₃",
+            "1 h",
+            "—",
+            "—",
+            "—",
+            "—",
+            "160 / 200",
+            "160 / 200",
+            "—"
+          ],
+          [
+            "CO",
+            "24 h",
+            "4 mg/m³ (0)",
+            "—",
+            "—",
+            "4 mg/m³ (18d)",
+            "4 / 4 mg/m³",
+            "4 / 4 mg/m³",
+            "4 mg/m³"
+          ],
+          [
+            "CO",
+            "8 h",
+            "10 mg/m³ (0)",
+            "9 ppm",
+            "10 mg/m³",
+            "10 mg/m³",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "CO",
+            "1 h",
+            "30 mg/m³ (0)",
+            "35 ppm",
+            "—",
+            "—",
+            "10 / 10 mg/m³",
+            "10 / 10 mg/m³",
+            "—"
+          ],
+          [
+            "Pb",
+            "annual",
+            "0.5",
+            "—",
+            "0.5",
+            "0.5",
+            "0.5 / 0.5*",
+            "0.5 / 0.5*",
+            "—"
+          ],
+          [
+            "Pb",
+            "3 months rolling",
+            "—",
+            "0.15",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "Pb",
+            "quarter",
+            "—",
+            "—",
+            "—",
+            "—",
+            "1 / 1*",
+            "1 / 1*",
+            "—"
+          ]
+        ],
+        "note": "* Lead is a GB Table 2 additional item, not phased Table 1; check implementation. Ozone eight-hour daily maximum and statistical forms vary by framework. WHO daily/eight-hour values generally use the 99th percentile (~3–4 days/year). Other WHO 2005 short-term guidelines, US secondary standards and EU long-term ozone objectives omitted. Original texts prevail."
+      }
+    }
+  },
+  {
+    "id": "wet-scrubber",
+    "cat": "air",
+    "keywords": "洗滌塔 吸收 氣液傳質 packed bed VOC SO2 absorption",
+    "refs": [
+      [
+        "US EPA — Wet scrubbers for gaseous control",
+        "https://www.epa.gov/air-emissions-monitoring-knowledge-base/monitoring-control-technique-wet-scrubber-gaseous-control"
+      ],
+      [
+        "US EPA — Packed-bed scrubber technical fact sheet",
+        "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1008OGN.TXT"
+      ]
+    ],
+    "zh-hk": {
+      "title": "濕式洗滌塔如何運作？",
+      "summary": "利用液體與污染氣體接觸，把特定污染物轉移至液相，並可透過化學反應促進去除。",
+      "caption": "逆流填料塔概念圖：氣體向上、洗滌液向下。未展示所有安全及控制設備。",
+      "steps": [
+        [
+          "進氣",
+          "污染氣體由塔底進入，向上穿過填料。"
+        ],
+        [
+          "吸收",
+          "噴淋液向下流過填料，增大有效氣液接觸面積。"
+        ],
+        [
+          "除霧",
+          "除霧器截留氣流夾帶的液滴；處理後氣體離開塔頂。"
+        ],
+        [
+          "循環",
+          "洗滌液經泵循環，部分排放並補充新液，控制溶解污染物累積。"
+        ]
+      ],
+      "sections": [
+        [
+          "科學原理 [1–2]",
+          "氣體吸收涉及氣相及液相間的傳質。填料增加接觸面積，而濃度與平衡狀態的差異提供傳質推動力。加入適合的反應劑可消耗已吸收的污染物，促進持續吸收，例如鹼液吸收部分酸性氣體。"
+        ],
+        [
+          "大學程度：傳質概念 [1–2]",
+          "簡化局部模型可寫成 N = Kᵧa(y − y*)。N 為單位填料體積的傳質速率，Kᵧa 為體積總傳質係數，y 為氣相莫耳分率，y* 為與液相平衡的氣相莫耳分率；係數的定義須與推動力及單位一致。"
+        ],
+        [
+          "監測與香港應用 [1]",
+          "可從香港工業廢氣或氣味控制的角度理解此技術。壓差、循環液流量及適用的液相 pH 等可反映運作狀態，但不能單獨證明符合排放標準。實際設備及牌照要求須另行核實。"
+        ],
+        [
+          "限制及常見誤解 [1–2]",
+          "水不是萬能吸收劑；低溶解度氣體可能需要其他控制方法。填料塔與文丘里洗滌器並不等同。污染物轉移至液相後，仍須適當處理排污液。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "How does a wet scrubber work?",
+      "summary": "Liquid contacts contaminated gas to transfer selected pollutants into the liquid phase; chemical reactions may enhance removal.",
+      "caption": "Conceptual counter-current packed tower. Gas rises while liquid descends. Not a complete engineering or safety drawing.",
+      "steps": [
+        [
+          "Gas inlet",
+          "Contaminated gas enters near the base and rises through the packing."
+        ],
+        [
+          "Absorption",
+          "Liquid flows down over the packing, increasing effective gas–liquid contact area."
+        ],
+        [
+          "Mist removal",
+          "A mist eliminator captures entrained droplets before the outlet gas leaves."
+        ],
+        [
+          "Recirculation",
+          "A pump recirculates liquid; blowdown and makeup control pollutant accumulation."
+        ]
+      ],
+      "sections": [
+        [
+          "Scientific principles [1–2]",
+          "Absorption involves mass transfer between gas and liquid. Packing provides contact area, while departure from phase equilibrium supplies the driving force. Suitable reagents can consume absorbed pollutants, sustaining absorption, as in alkaline scrubbing of some acidic gases."
+        ],
+        [
+          "University-level mass transfer [1–2]",
+          "A simplified local expression is N = Kᵧa(y − y*). N is the transfer rate per packing volume, Kᵧa is the volumetric overall mass-transfer coefficient, y is the gas mole fraction and y* is its equilibrium counterpart for the liquid. Coefficient definitions must match the driving force and units."
+        ],
+        [
+          "Monitoring and Hong Kong context [1]",
+          "Industrial emission and odour control in Hong Kong provide useful contexts for this technology. Pressure drop, liquid flow and applicable liquid pH can indicate operation, but do not alone establish compliance. Verify actual equipment and licence requirements separately."
+        ],
+        [
+          "Limitations and misconceptions [1–2]",
+          "Water does not absorb every gas effectively. Packed towers are not equivalent to Venturi scrubbers. Contaminants transferred to the liquid still require appropriate blowdown management."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "sewage-treatment",
+    "cat": "water",
+    "keywords": "污水廠 活性污泥 CEPT 曝氣 sedimentation wastewater DSD",
+    "refs": [
+      [
+        "Hong Kong DSD — Types of sewage treatment facilities",
+        "https://www.dsd.gov.hk/EN/Sewerage/Sewage_Treatment_Facilities/Type_of_Sewage_Treatment_Facilities/index.html"
+      ],
+      [
+        "Hong Kong DSD — Sha Tin Sewage Treatment Works",
+        "https://www.dsd.gov.hk/EN/HTML/20512.html"
+      ],
+      [
+        "Hong Kong DSD — Chemically enhanced primary treatment",
+        "https://www.dsd.gov.hk/EN/Sewerage/Technology_Employed/Chemically_Enhanced_Primary_Treatment/index.html"
+      ]
+    ],
+    "zh-hk": {
+      "title": "污水處理廠如何運作？",
+      "summary": "從物理分隔、生物降解到污泥處理，理解污水如何逐步淨化。",
+      "caption": "一般活性污泥法流程示意，並非特定香港廠房圖則；消毒及回用視乎設施。",
+      "steps": [
+        [
+          "隔篩除砂",
+          "去除大型雜物及砂粒，保護下游設備。"
+        ],
+        [
+          "初級沉澱",
+          "可沉降固體與部分有機物從水中分離。"
+        ],
+        [
+          "曝氣",
+          "微生物利用氧氣分解可生物降解物質。"
+        ],
+        [
+          "二級沉澱",
+          "分離生物污泥，部分污泥回流，剩餘污泥另行處理。"
+        ],
+        [
+          "消毒／排放",
+          "按設施需要降低病原微生物風險，再排放或進一步處理。"
+        ]
+      ],
+      "sections": [
+        [
+          "物理及生物處理 [1–2]",
+          "隔篩與除砂屬預備處理；初級沉澱利用重力移除可沉降物。活性污泥系統以微生物群落及供氧處理有機物，二級沉澱再分離生物固體。回流污泥維持生物量，剩餘污泥需另行處理。"
+        ],
+        [
+          "大學程度：物質平衡",
+          "水力停留時間的簡化估算為 HRT = V/Q，其中 V 為有效液體體積（m³），Q 為流量（m³/h），結果以小時表示。污泥齡與水力停留時間不同；實際停留時間分布受混合和短流影響。"
+        ],
+        [
+          "香港案例 [2–3]",
+          "沙田污水處理廠採用二級處理；昂船洲污水處理廠則採用化學強化一級處理（CEPT），透過投加化學劑改善固體分離。兩者不能視為相同工藝。"
+        ],
+        [
+          "限制及常見誤解 [1]",
+          "清澈出水不代表可直接飲用。不同工藝對溶解污染物、營養鹽及病原體的去除能力不同，須視乎處理級別及用途。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "How does a sewage treatment works operate?",
+      "summary": "Explore physical separation, biological degradation and sludge management in sewage treatment.",
+      "caption": "Illustrative conventional activated-sludge process, not a drawing of a particular Hong Kong facility. Disinfection and reuse depend on the site.",
+      "steps": [
+        [
+          "Screening and grit",
+          "Remove large debris and grit to protect downstream equipment."
+        ],
+        [
+          "Primary settling",
+          "Separate settleable solids and some associated organic matter."
+        ],
+        [
+          "Aeration",
+          "Microorganisms use oxygen to degrade biodegradable substances."
+        ],
+        [
+          "Final settling",
+          "Separate biomass, return some sludge and manage surplus sludge separately."
+        ],
+        [
+          "Disinfection / discharge",
+          "Where required, reduce pathogen risk before discharge or further treatment."
+        ]
+      ],
+      "sections": [
+        [
+          "Physical and biological treatment [1–2]",
+          "Screening and grit removal precede primary settling, which separates settleable solids by gravity. Activated sludge uses microbial communities and oxygen supply to treat organic material. Final settling separates biomass; return sludge maintains biomass and surplus sludge is managed separately."
+        ],
+        [
+          "University-level mass balance",
+          "Nominal hydraulic retention time is HRT = V/Q, where V is effective liquid volume in m³ and Q is flow in m³/h, yielding hours. Solids retention time is distinct; actual residence-time distributions depend on mixing and short-circuiting."
+        ],
+        [
+          "Hong Kong examples [2–3]",
+          "Sha Tin Sewage Treatment Works uses secondary treatment. Stonecutters Island uses chemically enhanced primary treatment (CEPT), improving solids separation with chemical addition. The processes are not equivalent."
+        ],
+        [
+          "Limitations and misconceptions [1]",
+          "Clear effluent is not necessarily potable. Removal of dissolved pollutants, nutrients and pathogens depends on the treatment level and intended use."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "bod",
+    "cat": "water",
+    "keywords": "BOD BOD5 生化需氧量 生物需氧量 DO COD 溶氧 oxygen demand",
+    "refs": [
+      [
+        "USGS — Biochemical oxygen demand and water",
+        "https://www.usgs.gov/water-science-school/science/biochemical-oxygen-demand-bod-and-water"
+      ],
+      [
+        "USGS — Dissolved oxygen and water",
+        "https://www.usgs.gov/water-science-school/science/dissolved-oxygen-and-water"
+      ],
+      [
+        "Hong Kong DSD — Types of sewage treatment facilities",
+        "https://www.dsd.gov.hk/EN/Sewerage/Sewage_Treatment_Facilities/Type_of_Sewage_Treatment_Facilities/index.html"
+      ]
+    ],
+    "zh-hk": {
+      "title": "生化需氧量（BOD）",
+      "summary": "理解微生物分解可生物降解物質時的耗氧量，以及有機污染與水體溶氧的關係。",
+      "caption": "五日培養溶氧變化的概念曲線，並非實測數據或標準動力學模型。",
+      "sections": [
+        [
+          "科學原理 [1–2]",
+          "BOD 是在指定測試條件下，微生物活動消耗的氧量指標，通常以 mg O₂/L 表示。BOD₅ 通常指在 20°C、避光培養五日的測定結果；視乎測試方法，也可能包含硝化耗氧。"
+        ],
+        [
+          "大學程度：簡化計算",
+          "對未接種、無其他修正的稀釋樣本，BOD₅ = (D₀ − D₅)/P，其中 D₀、D₅ 為初始及五日後溶氧（mg/L），P 為樣本佔培養瓶液體體積的比例。實際標準方法須考慮接種、空白、適用性及品質控制。"
+        ],
+        [
+          "環境影響及香港應用 [2–3]",
+          "可生物降解有機物增加可能使微生物耗氧增加，令受納水體溶氧下降；實際影響亦取決於流量、復氧、溫度等。香港污水處理的效果可從 BOD 等指標理解。"
+        ],
+        [
+          "限制及常見誤解 [1]",
+          "BOD 不等同 COD，也不是所有有毒物質的濃度。測試結果可能受抑制性物質、培養條件和微生物群落影響。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Biochemical oxygen demand (BOD)",
+      "summary": "Understand microbial oxygen consumption and the relationship between biodegradable pollution and dissolved oxygen.",
+      "caption": "Conceptual five-day dissolved-oxygen curve, not observed data or a standard kinetic model.",
+      "sections": [
+        [
+          "Scientific principles [1–2]",
+          "BOD measures oxygen consumed by microbial activity under specified test conditions, usually in mg O₂/L. BOD₅ commonly refers to incubation for five days at 20°C in darkness. Depending on the method, nitrification can contribute to the measured demand."
+        ],
+        [
+          "University-level calculation",
+          "For an unseeded diluted sample without other corrections, BOD₅ = (D₀ − D₅)/P, where D₀ and D₅ are initial and final dissolved oxygen in mg/L, and P is the sample volume fraction in the bottle. Standard methods require appropriate seed and blank corrections, validity criteria and quality control."
+        ],
+        [
+          "Environmental impact and Hong Kong context [2–3]",
+          "Biodegradable organic matter can increase microbial oxygen demand and reduce dissolved oxygen in receiving waters. Flow, reaeration and temperature also influence the outcome. BOD is among the indicators used to understand sewage treatment performance in Hong Kong."
+        ],
+        [
+          "Limitations and misconceptions [1]",
+          "BOD is not COD or a measure of all toxic contaminants. Inhibitory substances, incubation conditions and microbial communities can influence results."
+        ]
+      ]
+    }
+  }
 ]
