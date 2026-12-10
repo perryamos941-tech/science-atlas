@@ -35,3 +35,7 @@ Category links now use URL query parameters and native #featured fragments. On l
 
 ## V0.4.0 — Editorial field reference
 Navy/ivory editorial layout, compact article index, 24 original bilingual SVG illustrations (48 language assets), full-size figure links, explicit concentration units and mobile expandable standards comparisons. All source links, article text and standards values retained. Figure captions updated for BOD and PM2.5 comparison. Illustrations are educational and pending expert review. Native category navigation retained.
+
+
+## V0.4.1 — Hong Kong Traditional Chinese editorial review
+All 24 Chinese topics revised for clear Hong Kong written Chinese, with terminology, captions, interface and standards presentation harmonised. English scientific content, citations and concentration values retained. Editorial revision, not independent scientific or legal verification.
