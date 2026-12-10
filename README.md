@@ -27,3 +27,7 @@ Ten new bilingual topics: basics, PM, NOx, SO2, ozone, CO, VOC, lead, AQHI and s
 
 ## V0.3.0 — Air Science deep dive and mobile navigation
 Eleven new bilingual topics covering chemistry, instruments, six control/engineering topics, IAQ, dispersion and Hong Kong law. Category taps focus and scroll to results; result count, clear/back controls, and air subcategories are available. Existing standards are preserved. New content awaits human review. Run `python tools/build.py` to regenerate. No backend or tracking added.
+
+
+## V0.3.1 — Native mobile category navigation
+Category links now use URL query parameters and native #featured fragments. On load, the selected category is restored and a direct positional scroll is applied after layout. Versioned CSS/JS URLs avoid stale assets on the updated homepages. Existing content unchanged.
